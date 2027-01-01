@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T21:44:09Z",
+  "generated_at": "2027-01-01T22:05:43Z",
   "input": "/home/runner/work/camlisted/camlisted/data/streams.json",
-  "total": 8515,
-  "resolved": 7633,
-  "unresolved": 882,
+  "total": 8548,
+  "resolved": 7663,
+  "unresolved": 885,
   "resolution_sources": {
-    "place-hint-geocoder": 6457,
-    "youtube-recordingDetails": 968,
-    "youtube-channel-country": 885,
-    "gemini-geocoder": 208
+    "place-hint-geocoder": 6481,
+    "youtube-recordingDetails": 971,
+    "youtube-channel-country": 890,
+    "gemini-geocoder": 211
   },
   "cameras": [
     {
@@ -11980,9 +11980,9 @@
       "channel_id": "UCSkaixM5p8mYuBIdy2J0ZHw",
       "channel_title": "Watchers Club",
       "location": {
-        "lat": 37.5666791,
-        "lng": 126.9782914,
-        "city": "서울특별시",
+        "lat": 36.638392,
+        "lng": 127.6961188,
+        "city": null,
         "region": null,
         "country": "KR",
         "level": "place",
@@ -11990,18 +11990,18 @@
         "source": "place-hint-geocoder",
         "renderable": true,
         "evidence": [
-          "Seoul, South Korea"
+          "Korean"
         ]
       },
       "location_candidates": [
         {
-          "query": "Seoul, South Korea",
-          "lat": 37.5666791,
-          "lng": 126.9782914,
-          "display_name": "서울특별시, 대한민국",
+          "query": "Korean",
+          "lat": 36.638392,
+          "lng": 127.6961188,
+          "display_name": "대한민국",
           "source": "place-hint-geocoder",
           "evidence": [
-            "Seoul, South Korea"
+            "Korean"
           ]
         }
       ],
@@ -12011,11 +12011,11 @@
         "Top10 Korean Food Street ● Itaewon Street Seoul South Korea Travel Vlog Tv 이태원거리",
         "Korea",
         "Vlog Tv 이태원거리",
-        "Seoul, South Korea",
-        "Itaewon, South Korea",
-        "Seoul Walking Tour, South Korea",
-        "워킹투어",
-        "라이브"
+        "Watchersclub Buy, Maine, United States",
+        "Korean",
+        "Street",
+        "Itaewon Street Seoul",
+        "Watchers Club"
       ],
       "status": "resolved"
     },
@@ -12630,9 +12630,7 @@
         "Main Plaza מצלמות הכותל",
         "the Western Wall - Main Plaza מצלמות הכותל",
         "הכותל המערבי",
-        "המערבי",
-        "the Link Below",
-        "# #שידור_חי #הכותל עברית: שליחת פתקים לכותל בלינק הבא - Https:"
+        "המערבי"
       ],
       "status": "resolved"
     },
@@ -12717,8 +12715,8 @@
         "7 Kilauea Volcano Livestream In Hawaii ( B)",
         "Kilauea Volcano Livestream",
         "Afartv",
-        "the Coming Weeks",
-        "Both Vents"
+        "Both Vents",
+        "Both Vents Overnight"
       ],
       "status": "resolved"
     },
@@ -25145,7 +25143,7 @@
         "Www.google.com",
         "App-smartcity.gunungkidulkab.go.id",
         "Streaming Pemerintah Kabupaten Gunungkidul. Informasi Kamera:",
-        "Titik Lokasi: Kapanewon Rongkop Barat",
+        "Titik Lokasi: Kapanewon Panggang",
         "Kategori: Lalu Lintas"
       ],
       "status": "resolved"
@@ -29605,7 +29603,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -48453,18 +48451,40 @@
       "channel_id": "UCaK6gtupBKPeQT-ZLSEWigg",
       "channel_title": "PEACEFUL MIND",
       "location": {
-        "lat": 40.7127753,
-        "lng": -74.0059728,
-        "level": "gps",
-        "confidence": 1.0,
-        "source": "youtube-recordingDetails",
+        "lat": -31.4286683,
+        "lng": 152.914837,
+        "city": "Port Macquarie",
+        "region": "New South Wales",
+        "country": "AU",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
         "renderable": true,
         "evidence": [
-          "YouTube recordingDetails.location"
+          "New York Walk"
         ]
       },
-      "location_candidates": [],
-      "location_hints": [],
+      "location_candidates": [
+        {
+          "query": "New York Walk",
+          "lat": -31.4286683,
+          "lng": 152.914837,
+          "display_name": "Mrs York's Walk, Port Macquarie, New South Wales, 2444, Australia",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "New York Walk"
+          ]
+        }
+      ],
+      "location_hints": [
+        "New York Walk - Busy Streets of Manhattan, Walking Tour Nyc Summer 2023",
+        "New York Walk",
+        "Busy Streets of Manhattan",
+        "Walking Tour Nyc Summer",
+        "Peaceful Mind",
+        "Mind",
+        "New York City"
+      ],
       "status": "resolved"
     },
     {
@@ -53918,15 +53938,15 @@
       ],
       "location_hints": [
         "Itajaí, Santa Catarina, Brazil",
-        "de santa Catarina E do, Brazil",
-        "santa Catarina E do Brasil",
+        "Inscreva, Sergipe, Brazil",
+        "santa Catarina, Brazil",
+        "Pelo, Brazil",
         "Salseiros, Itajaí",
         "Itajaí",
         "Viaduto Reinaldo Schmithausen X Jorge Lacerda",
         "Sentido Ilhota E Br-101 Sul",
         "Sentido Ilhota E Br",
-        "Sul",
-        "Conexãodctv - Oficial"
+        "Sul"
       ],
       "status": "resolved"
     },
@@ -55633,10 +55653,10 @@
       "channel_id": "UCLav_kTu9PmAEChvGyrPbhQ",
       "channel_title": "WebcamSydney",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -55649,9 +55669,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -84198,7 +84218,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -89812,8 +89832,8 @@
         "7 Kilauea Volcano Livestream In Hawaii ( A)",
         "Kilauea Volcano Livestream",
         "Afartv",
-        "the Coming Weeks",
-        "Both Vents"
+        "Both Vents",
+        "Both Vents Overnight"
       ],
       "status": "resolved"
     },
@@ -92218,51 +92238,6 @@
         "Aquarena Springs Drive @ Sessom Drive",
         "Aquarena Springs Drive",
         "Sessom Drive",
-        "Traffic",
-        "san Marcos",
-        "City of san Marcos",
-        "Texas Traffic"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "wMsY4Sj9ljg",
-      "title": "Sessom @ Comanche",
-      "channel_id": "UCjasbMOPUeXxvKeqzTmq6SA",
-      "channel_title": "San Marcos, TX Traffic Cameras",
-      "location": {
-        "lat": 29.8826436,
-        "lng": -97.9405828,
-        "city": "San Marcos",
-        "region": "Texas",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "san Marcos, Texas, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "san Marcos, Texas, United States",
-          "lat": 29.8826436,
-          "lng": -97.9405828,
-          "display_name": "San Marcos, Hays County, Texas, 78666, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "san Marcos, Texas, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "san Marcos, Tx Traffic",
-        "san Marcos, Texas, United States",
-        "City of san Marcos, Texas Traffic",
-        "Sessom @ Comanche",
-        "Sessom",
-        "Comanche",
         "Traffic",
         "san Marcos",
         "City of san Marcos",
@@ -100465,10 +100440,10 @@
       "channel_id": "UCzerbLz0ao3EqLReCfnAo_w",
       "channel_title": "Super Sconto Web",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -100481,9 +100456,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -103670,8 +103645,8 @@
         "7 Kilauea Volcano Livestream In Hawaii ( C)",
         "Kilauea Volcano Livestream",
         "Afartv",
-        "the Coming Weeks",
-        "Both Vents"
+        "Both Vents",
+        "Both Vents Overnight"
       ],
       "status": "resolved"
     },
@@ -105366,10 +105341,10 @@
       "channel_id": "UCv_j5z-ycOLJv_TrIlSnLIA",
       "channel_title": "弱電大叔",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -105382,9 +105357,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -107348,10 +107323,10 @@
       "channel_id": "UCYzwKHFr5hQYgkWkHmNoqyA",
       "channel_title": "PENGBORN",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -107364,9 +107339,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -109710,9 +109685,9 @@
       "channel_id": "UCYQRrRKAH7OU-6OmJHZuIxQ",
       "channel_title": "IPVM",
       "location": {
-        "lat": 22.3492361,
-        "lng": 114.1857778,
-        "city": null,
+        "lat": 22.2818333,
+        "lng": 114.1582831,
+        "city": "香港 Hong Kong",
         "region": "香港 Hong Kong",
         "country": "CN",
         "level": "place",
@@ -109726,8 +109701,8 @@
       "location_candidates": [
         {
           "query": "Hong Kong",
-          "lat": 22.3492361,
-          "lng": 114.1857778,
+          "lat": 22.2818333,
+          "lng": 114.1582831,
           "display_name": "香港 Hong Kong, 中国",
           "source": "place-hint-geocoder",
           "evidence": [
@@ -112573,10 +112548,10 @@
       "channel_id": "UCRW3VLiVep5Ud4Ovhj2eUyA",
       "channel_title": "Мастерская Настроения",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -112589,9 +112564,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -115067,10 +115042,10 @@
       "channel_id": "UC49kPBuYfWLTpcPhng232xg",
       "channel_title": "请叫我卡哥",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -115083,9 +115058,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -117262,51 +117237,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "-4FlFl8Ert0",
-      "title": "FLYING OVER PUNTA CANA (4K UHD) – Soothing Music Along With Beautiful Nature Video - 4K Video UHD #1",
-      "channel_id": "UCKBfLoxRq0AiEidt2XEAasw",
-      "channel_title": "4K Peaceful Film",
-      "location": {
-        "lat": 40.7395087,
-        "lng": -79.1053129,
-        "city": "Rayne Township",
-        "region": "Pennsylvania",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Home, Indiana, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Home, Indiana, United States",
-          "lat": 40.7395087,
-          "lng": -79.1053129,
-          "display_name": "Home, Rayne Township, Indiana County, Pennsylvania, 15747, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Home, Indiana, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Spa Time, Oregon, United States",
-        "Home, Indiana, United States",
-        "the Office, Indiana, United States",
-        "Spa, Oregon, United States",
-        "Sleeping, Oregon, United States",
-        "Unwind, Oregon, United States",
-        "Flying Over Punta Cana ( )",
-        "Video #1",
-        "K Peaceful Film",
-        "Film"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "jo5vURf4qlk",
       "title": "HR Building Construction 02",
       "channel_id": "UC0KATzltPLi81vXPhaCYKvQ",
@@ -117817,10 +117747,10 @@
       "channel_id": "UCYzwKHFr5hQYgkWkHmNoqyA",
       "channel_title": "PENGBORN",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -117833,9 +117763,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -119616,10 +119546,10 @@
       "channel_id": "UCWw6scNyopJ0yjMu1SyOEyw",
       "channel_title": "talkSPORT",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -119632,9 +119562,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -124526,10 +124456,10 @@
       "channel_id": "UCRW3VLiVep5Ud4Ovhj2eUyA",
       "channel_title": "Мастерская Настроения",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -124542,9 +124472,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -126818,10 +126748,10 @@
       "channel_id": "UCRW3VLiVep5Ud4Ovhj2eUyA",
       "channel_title": "Мастерская Настроения",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -126834,9 +126764,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -128697,10 +128627,10 @@
       "channel_id": "UCgvqvBoSHB1ctlyyhoHrGwQ",
       "channel_title": "Amixem",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -128713,9 +128643,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -128760,7 +128690,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -145719,10 +145649,10 @@
       "channel_id": "UCiBug1rhhIY5lR4Berdnmnw",
       "channel_title": "ipvision.by",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -145735,9 +145665,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -156447,10 +156377,10 @@
       "channel_id": "UCQLL55-1W-OfY2gbzuGpT9A",
       "channel_title": "Будда Гришна",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -156463,9 +156393,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -156672,10 +156602,10 @@
       "channel_id": "UCHxUo3oQLnND1loFjxHvOTA",
       "channel_title": "Bew Varaporn",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -156688,9 +156618,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -161294,26 +161224,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "8e0Rnxtxwqg",
-      "title": "جولة نابلسية / نابلس مباشر",
-      "channel_id": "UCLnUrTcIF8J973avmte8cvw",
-      "channel_title": "نابلس مباشر Nablus Live",
-      "location": {
-        "lat": 32.2226678,
-        "lng": 35.2621461,
-        "level": "gps",
-        "confidence": 1.0,
-        "source": "youtube-recordingDetails",
-        "renderable": true,
-        "evidence": [
-          "YouTube recordingDetails.location"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [],
-      "status": "resolved"
-    },
-    {
       "video_id": "R9Wrl_gZWbQ",
       "title": "🔴 MIDDLE EAST, RUSSIA, BALTICS & POLAND LIVE 24/7 | Cams, Alerts & Breaking News",
       "channel_id": "UC2SO-5oK1SE4IqNXh4oqq1A",
@@ -164160,51 +164070,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "dOdzr9dVL5c",
-      "title": "🔴 Magical Christmas in Germany 🇩🇪🎄 | Munich & Nuremberg Christmas Market Walking Tour",
-      "channel_id": "UCW-sBSi7kvE7bg95i_kMa7w",
-      "channel_title": "Lady Walks The Globe",
-      "location": {
-        "lat": 46.2398647,
-        "lng": -123.1391172,
-        "city": null,
-        "region": "Washington",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Germany, Oregon, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Germany, Oregon, United States",
-          "lat": 46.2398647,
-          "lng": -123.1391172,
-          "display_name": "Germany Creek, Cowlitz County, Washington, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Germany, Oregon, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Germany",
-        "Magical Christmas In Germany",
-        "Germany, Oregon, United States",
-        "Join, Maine, United States",
-        "One of, Germany",
-        "Enjoy the Festive Christmas Atmosphere of, Germany",
-        "24 Hours Walking Tour In Germany",
-        "Magical Christmas",
-        "Munich & Nuremberg Christmas Market Walking Tour",
-        "Munich"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "UzGWTrW5fY8",
       "title": "NASA Live Stream 4K - View Earth from Space: ISS Live Feed October 2 2026",
       "channel_id": "UCGoxeUWHR00E0gjibgjK38w",
@@ -165675,51 +165540,6 @@
         "ライブカメラ設置をご検討の方へ",
         "プライバシー保護について O 撮影された映像は、個人情報保護の観点から、解像度を落として配信しています。",
         "プライバシー保護について O 撮影された映像は"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "Z9Q9akr7QSE",
-      "title": "【🔴LIVE】🌊材木座海岸／🏖由比ガ浜 ／🚙県営材木座駐車場＠ローカス鎌倉：🎥by HviewCam",
-      "channel_id": "UCfoiWJgMmg4p9olz1WE0-9A",
-      "channel_title": "FlyingSuika",
-      "location": {
-        "lat": 35.3137738,
-        "lng": 139.5410038,
-        "city": "鎌倉市",
-        "region": null,
-        "country": "JP",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "由比ガ浜"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "由比ガ浜",
-          "lat": 35.3137738,
-          "lng": 139.5410038,
-          "display_name": "鎌倉葉山線, 由比ガ浜三丁目, 長谷, 殿入下, 鎌倉市, 神奈川県, 248-0016, 日本",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "由比ガ浜"
-          ]
-        }
-      ],
-      "location_hints": [
-        "材木座海岸／ 由比ガ浜 ／ 県営材木座駐車場＠ローカス鎌倉： By Hviewcam",
-        "由比ガ浜",
-        "県営材木座駐車場",
-        "ローカス鎌倉",
-        "@winkama ■ローカス鎌倉ショップ Https:",
-        "ローカス鎌倉ショップ Https",
-        "■株式会社ローカス Facebook：https:",
-        "株式会社ローカス Facebook",
-        "Vra9qq8mla2p7nvgujspng #ライブカメラ #鎌倉 #材木座",
-        "ライブカメラ"
       ],
       "status": "resolved"
     },
@@ -171308,10 +171128,10 @@
         "Weather As It Happens: Fog, Thunderstorms, Snow, Big Gusts",
         "Common.cold.fyi Boston Common App For Iphone, Ipad & Apple Tv → Https:",
         "Id6823025497 Pink-sky Alerts On Your Phone (free, No Account) → Https:",
-        "Licensing: Hello@thirdpolararch.com Boston, Ma #bostonlive #bostoncommon #boston",
         "Fall Color, By the",
         "Prudential Center, 200 Clarendon",
         "Free, No Account",
+        "Our Own Weather Station, Pm",
         "Boston, Massachusetts, United States",
         "Boston Pink-sky Alerts On Your Phone (free, No Account) → Https:"
       ],
@@ -175707,7 +175527,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -178498,6 +178318,7 @@
         }
       ],
       "location_hints": [
+        "Changing Rhythms of Mallorca, Spain",
         "26 Slow Tv · Daily Livecam Over Palma de Mallorca",
         "Slow Tv",
         "Daily Livecam Over Palma de Mallorca",
@@ -178506,8 +178327,7 @@
         "Breathtaking Views Over the City",
         "Palma de Mallorca",
         "Cloud Level",
-        "the Ordinary",
-        "Spectacular Sunsets"
+        "the Ordinary"
       ],
       "status": "resolved"
     },
@@ -183355,7 +183175,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -207985,7 +207805,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -215276,10 +215096,10 @@
       "channel_id": "UCa85JIfBxZgcrsd8Ar7Z9nw",
       "channel_title": "Телеканал ICTV",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -215292,9 +215112,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -217929,7 +217749,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -222456,51 +222276,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "NDbyLAoMfzc",
-      "title": "A Lamplit Stone Bookshop on a Snowy Seaside Lane | Cozy Waves & Dark Academia Piano for Study",
-      "channel_id": "UCAK3rtA9iAsTQE38k4AUeEg",
-      "channel_title": "Ravenhall",
-      "location": {
-        "lat": -28.7652236,
-        "lng": 24.7699786,
-        "city": "Sol Plaatje Local Municipality",
-        "region": "Northern Cape",
-        "country": "ZA",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Study"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Study",
-          "lat": -28.7652236,
-          "lng": 24.7699786,
-          "display_name": "Study, Fabricia, Southridge, Sol Plaatje Ward 22, Sol Plaatje Local Municipality, Frances Baard District Municipality, Northern Cape, 8515, South Africa",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Study"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Lyrics, Oregon, United States",
-        "A Lamplit Stone Bookshop On A Snowy Seaside Lane",
-        "Lamplit Stone Bookshop",
-        "Snowy Seaside Lane",
-        "Cozy Waves & Dark Academia Piano For Study",
-        "Cozy Waves",
-        "Dark Academia Piano",
-        "Study",
-        "Ravenhall",
-        "White"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "lM6OE11SeVw",
       "title": "Kepler Communications Live Space Cam",
       "channel_id": "UCl9eKydGU8kbp8ZL5zFGsig",
@@ -223882,10 +223657,10 @@
       "channel_id": "UC5CMNWLupGXtuVGD00qEWPg",
       "channel_title": "7-ElevenZ",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -223898,9 +223673,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -226830,7 +226605,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -230455,7 +230230,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -231633,7 +231408,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -231786,51 +231561,6 @@
         "Press",
         "Including Top Stories",
         "the"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "BQxA8yLFlvc",
-      "title": "🔴LIVE Cozy Cottage Bird Feeder: Cardinals, Blue Jays, Chickadees, Squirrels, Nature Sounds, Cat TV",
-      "channel_id": "UC96yKVfTp74vXuKav0X6r9A",
-      "channel_title": "BRUUNO MS",
-      "location": {
-        "lat": 42.1844661,
-        "lng": -122.6641868,
-        "city": "Ashland",
-        "region": "Oregon",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Relax, Oregon, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Relax, Oregon, United States",
-          "lat": 42.1844661,
-          "lng": -122.6641868,
-          "display_name": "Relax Inn, 535, Clover Lane, Ashland, Jackson County, Oregon, 97520, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Relax, Oregon, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Bruuno, Mississippi, United States",
-        "Enjoy the Beauty of Blue Jays, Oregon, United States",
-        "Relax, Oregon, United States",
-        "Bruuno Ms",
-        "Bruuno",
-        "Dawn",
-        "the Trees",
-        "Front of the",
-        "Home Meditation",
-        "Search of"
       ],
       "status": "resolved"
     },
@@ -242577,51 +242307,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "_5xTCu9be-k",
-      "title": "Wildlife Rescue of Dade County Eagle Nest Cam",
-      "channel_id": "UCtMr9ZgraacKwDyBhA_FbqQ",
-      "channel_title": "Wildlife Rescue of Dade County",
-      "location": {
-        "lat": 25.6364246,
-        "lng": -80.4989467,
-        "city": null,
-        "region": "Florida",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Miami-dade County, Florida, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Miami-dade County, Florida, United States",
-          "lat": 25.6364246,
-          "lng": -80.4989467,
-          "display_name": "Miami-Dade County, Florida, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Miami-dade County, Florida, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Miami-dade County, Florida, United States",
-        "Sadly, Indiana, United States",
-        "21, R2 11",
-        "27, R3 12",
-        "10, R2 06",
-        "23, R5 02",
-        "14, R5 03",
-        "29, R5 06",
-        "04, R4 Last Seen 08",
-        "15, R5 08"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "ZGAf77sGw6Q",
       "title": "LIVE Burrowing Owl Nest Cam - Oregon – Owl Research Institute | explore.org",
       "channel_id": "UCj4hEwVyYXppFFh5P_Hp_Jw",
@@ -242917,10 +242602,10 @@
       "channel_id": "UCKDbhr63v3aTWoFC3VeznAA",
       "channel_title": "EZTechVidz",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -242933,9 +242618,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -243287,7 +242972,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -252116,10 +251801,10 @@
         "Japan",
         "Skycam-guide, Montana, United States",
         "Gunma, Japan",
-        "?utm_source=youtube&utm_medium= &utm_campaign=skycam 画面の山の名前と見かた",
-        "Skycam 画面の山の名前と見かた",
-        "Location 嬬恋牧場work&camp（群馬県吾妻郡嬬恋村）山の上のワークプレイスとキャンプ場 Https:",
-        "群馬県吾妻郡嬬恋村"
+        "冬の3泊セット：2泊＋1泊半額（3月31日のご到着まで・公式サイトだけ）",
+        "公式サイトだけ",
+        "Winter 3-night Set, the 3rd Night Half Price: Https:",
+        "?utm_source=youtube&utm_medium= &utm_campaign=skycam 画面の山の名前と見かた"
       ],
       "status": "resolved"
     },
@@ -255298,51 +254983,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "PVbFpxqjhdU",
-      "title": "🔴🇺🇸 LIVE: CHICAGO MAGNIFICENT MILE LIGHTS FESTIVAL 2026 | CHRISTMAS PARADE, GIANT BALLOONS & FLOATS",
-      "channel_id": "UCLfDl-gvNFKES2AwydL26GA",
-      "channel_title": "Nations Unveiled",
-      "location": {
-        "lat": 42.400947,
-        "lng": -83.9145336,
-        "city": "Dexter Township",
-        "region": "Michigan",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "the, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "the, United States",
-          "lat": 42.400947,
-          "lng": -83.9145336,
-          "display_name": "The, Peach Mountain Lane, Dover, Dexter Township, Washtenaw County, Michigan, 48130, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "the, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Christmas Parade, Giant Balloons & Floats",
-        "Years of One of, United States",
-        "the, United States",
-        "the United States",
-        "🇺 : Chicago Magnificent Mile Lights Festival 2026",
-        "Chicago Magnificent Mile Lights Festival",
-        "Christmas Parade",
-        "Giant Balloons",
-        "Floats",
-        "Nations Unveiled"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "6tvSmDx5W94",
       "title": "【LIVE配信】宇都宮の空模様（ライブカメラ）",
       "channel_id": "UCG78EKOzkFEhOG3Nfv8J-YQ",
@@ -256362,7 +256002,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -257768,10 +257408,10 @@
       "channel_id": "UCRW3VLiVep5Ud4Ovhj2eUyA",
       "channel_title": "Мастерская Настроения",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -257784,9 +257424,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -258211,7 +257851,7 @@
           "query": "the",
           "lat": -5.0598744,
           "lng": -42.8235102,
-          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Borba Gato, Itaperu, Teresina, Piauí, Região Nordeste, 64007-350, Brasil",
+          "display_name": "Aeroporto de Teresina - Senador Petrônio Portella, Rua Aries, Itaperu, Teresina, Piauí, Região Nordeste, 64002-620, Brasil",
           "source": "place-hint-geocoder",
           "evidence": [
             "the"
@@ -259402,51 +259042,6 @@
         "Y Su Contenido",
         "\"valparaiso - Manupuntocl\"",
         "@manupuntocl"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "fWYWcFH4w_I",
-      "title": "​🔴 PRAIA DE SANTOS AO VIVO EM 4K | Gonzaga e Canal 2 — Clima e Mar Agora",
-      "channel_id": "UCHhtdcqzwyPYY0qBlEPh0QQ",
-      "channel_title": "Olhar 013",
-      "location": {
-        "lat": -23.9609448,
-        "lng": -46.3166316,
-        "city": "Santos",
-        "region": "São Paulo",
-        "country": "BR",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Santos, São Paulo, Brazil"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Santos, São Paulo, Brazil",
-          "lat": -23.9609448,
-          "lng": -46.3166316,
-          "display_name": "Santos, São Paulo, Região Sudeste, Brasil",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Santos, São Paulo, Brazil"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Santos, São Paulo, Brazil",
-        "Inscreva, Sergipe, Brazil",
-        "Litoral de São Paulo, Brazil",
-        "Santos Ao",
-        "​ Praia de Santos Em",
-        "Praia de Santos",
-        "Gonzaga E Canal 2 — Clima E Mar Agora",
-        "Gonzaga E Canal",
-        "E Mar",
-        "Clima E Mar Agora"
       ],
       "status": "resolved"
     },
@@ -263131,51 +262726,6 @@
         "주시윤",
         "김현우",
         "정해창"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "Lw8fjG2yk78",
-      "title": "🔴 LIVE CCTV Simpang Gadog – Pantauan Lalu Lintas Real Time | by Cemerlang CCTV",
-      "channel_id": "UC0fVOHCQqw3S8DWHE7OdCMA",
-      "channel_title": "Pakuan Network",
-      "location": {
-        "lat": -6.5963564,
-        "lng": 106.7973188,
-        "city": "Bogor",
-        "region": "Jawa Barat",
-        "country": "ID",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Bogor, Indonesia"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Bogor, Indonesia",
-          "lat": -6.5963564,
-          "lng": 106.7973188,
-          "display_name": "Bogor, Jawa Barat, Indonesia",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Bogor, Indonesia"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Bogor, Indonesia",
-        "Simpang Gadog – Pantauan Lalu Lintas",
-        "Simpang Gadog",
-        "Pantauan Lalu Lintas",
-        "By Cemerlang",
-        "Cemerlang",
-        "Pantauan Lalu Lintas By Cemerlang",
-        "Pakuan Network",
-        "Network",
-        "Donasi"
       ],
       "status": "resolved"
     },
@@ -272936,51 +272486,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "fxyKFRYsZiQ",
-      "title": "Christmas Lights Library Café Jazz ☕ Snowy Village Street | Bossa Nova for Study & Work",
-      "channel_id": "UCldHa01sfwIOmIjHaJMCBfQ",
-      "channel_title": "Jazz at 9",
-      "location": {
-        "lat": -38.3712328,
-        "lng": 145.1233483,
-        "city": "Melbourne",
-        "region": "Victoria",
-        "country": "AU",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Village Street"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Village Street",
-          "lat": -38.3712328,
-          "lng": 145.1233483,
-          "display_name": "Village Street, Balnarring, Melbourne, Victoria, 3926, Australia",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Village Street"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Good Book, Oregon, United States",
-        "the Assistant Helps, Maine, United States",
-        "朝9時、仕事を始める一杯のコーヒーとジャズ。 毎朝3時間の新作 毎日、新しいカフェからライブ 作り方：二人の小さな子供の父が、aiの道具とaiの助手の手を借りて作っています。カフェのテーマと絵を選び、公開を決めるのは私です。最初の動画から全部、子供たちと一緒に絵と曲を確かめ、好きでないものは外しています。",
-        "Christmas Lights Library Café Jazz Snowy Village Street",
-        "Christmas Lights Library Café Jazz Snowy",
-        "Village Street",
-        "Bossa Nova For Study & Work",
-        "Bossa Nova",
-        "Study",
-        "Work"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "25ixy6ayI_U",
       "title": "AssettoCorsa ライブカメラ 首都高パブリックサーバー",
       "channel_id": "UCGWjmKQDfbo5xrNOms7tbfA",
@@ -282050,26 +281555,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "G71UDpk-RJ4",
-      "title": "🔴 LIVE 4K | Eisvogel & Wasservögel – Kingfisher Cam | Buxtehude – Germany | Interaktiv",
-      "channel_id": "UC5KqC2wOa1uEMHy2hV6258g",
-      "channel_title": "FLUSSCAM BUXTEHUDE",
-      "location": {
-        "lat": 53.467942,
-        "lng": 9.6897886,
-        "level": "gps",
-        "confidence": 1.0,
-        "source": "youtube-recordingDetails",
-        "renderable": true,
-        "evidence": [
-          "YouTube recordingDetails.location"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [],
-      "status": "resolved"
-    },
-    {
       "video_id": "E8OP9jKIWPI",
       "title": "Glockstube St. Peter & Paul Ratingen",
       "channel_id": "UCWoSSpMoASiCNk35MlZ2WAw",
@@ -282324,8 +281809,8 @@
         "7 – آخر الأخبار",
         "آخر الأخبار",
         "Newswarm",
-        "مانشستر يونايتد يوجه أنظاره نحو لاعب من بشكتاش",
-        "مانشستر يونايتد يوجه أنظاره نحو لاعب"
+        "أزمة تضرب معسكر النادي الأهلي السعودي وتصرف مرفوض من المدرب",
+        "أزمة تضرب معسكر النادي الأهلي السعودي"
       ],
       "status": "resolved"
     },
@@ -283082,16 +282567,16 @@
         }
       ],
       "location_hints": [
-        "Dibacakan Penyiar Berbahasa, Indonesia",
-        "Berita Belanda Hari Ini — Senin, 28 Desember 2026",
-        "21.00 Brasil",
-        "Brasil",
+        "Jam Nonstop Dengan Penyiar Bahasa, Indonesia",
         "Indonesia",
         "Kota Dunia Sekarang",
         "World Cities — Zelantara News # #subscribe #views",
         "Cities",
         "Zelantara News",
-        "Subscribe"
+        "Subscribe",
+        "Views",
+        "Kota Dunia Sekarang World Cities",
+        "Zelantara News # #subscribe #views"
       ],
       "status": "resolved"
     },
@@ -287761,26 +287246,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "qp_nJUfrTok",
-      "title": "🦌 Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada - Christmas Week",
-      "channel_id": "UC-ywdvCNkkYdoIsKWLHCvog",
-      "channel_title": "Deer Streams",
-      "location": {
-        "lat": 56.130366,
-        "lng": -106.346771,
-        "level": "gps",
-        "confidence": 1.0,
-        "source": "youtube-recordingDetails",
-        "renderable": true,
-        "evidence": [
-          "YouTube recordingDetails.location"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [],
-      "status": "resolved"
-    },
-    {
       "video_id": "_4H6_e9kY-s",
       "title": "Heathrow Airport Live - Wednesday 23rd December 2026",
       "channel_id": "UC6q_hfBThkGdmQ5Vb4kWjWA",
@@ -288756,51 +288221,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "foCW5DciEEA",
-      "title": "Zephyr Beach Club 🔴 Lamai Beach, Koh Samui, Thailand | Live Webcam",
-      "channel_id": "UC_cmEauzsnJ4trDXLiIug1Q",
-      "channel_title": "STREETS OF THAILAND",
-      "location": {
-        "lat": 9.5013945,
-        "lng": 99.9956193,
-        "city": null,
-        "region": null,
-        "country": "TH",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Koh Samui, Thailand"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Koh Samui, Thailand",
-          "lat": 9.5013945,
-          "lng": 99.9956193,
-          "display_name": "เกาะสมุย, จังหวัดสุราษฎร์ธานี, ประเทศไทย",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Koh Samui, Thailand"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Koh Samui, Thailand",
-        "Zephyr Beach Club Lamai Beach, Koh Samui, Thailand",
-        "Thailand",
-        "Streets of Thailand",
-        "Streets of, Thailand",
-        "Nightlife Around Koh Samui, Oregon, United States",
-        "Simply Missing, Thailand",
-        "Welcome To Streets of Thailand! Explore Koh Samui And Beyond Through 24",
-        "Zephyr Beach",
-        "Lamai Beach"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "QcMxxAIo8CI",
       "title": "🔴 LIVE: Porto Moniz Lava Pools Webcam - Aqua Natura Madeira | Madeira-Web",
       "channel_id": "UCbZNp6qI3ffGgYhnAF9whyQ",
@@ -288977,51 +288397,6 @@
         "la Isla de Madeira",
         "la Furia de Las Olas",
         "Caminata"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "Sg-USo5UUew",
-      "title": "Vista Panorâmica da Praia dos Artistas, Praia do Meio, Forte dos Reis Magos e Ponte Newton Navarro.",
-      "channel_id": "UCNrkCeEzYg79oHO2_5VRDMw",
-      "channel_title": "FVF DRONE LIVES 24H",
-      "location": {
-        "lat": -15.5683655,
-        "lng": -56.1258434,
-        "city": "Cuiabá",
-        "region": "Mato Grosso",
-        "country": "BR",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Tempo Real"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Tempo Real",
-          "lat": -15.5683655,
-          "lng": -56.1258434,
-          "display_name": "Novo Tempo, Cuiabá, Mato Grosso, Região Centro-Oeste, Brasil",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Tempo Real"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Gmail.com Inscreva, Sergipe, Brazil",
-        "Fvf H",
-        "Fvf Drone Lives 24h",
-        "Fvf Drone Lives",
-        "Tempo Real",
-        "Alta Qualidade",
-        "Privacidade Sua Marca Pode Aparecer",
-        "Nossas Transmissões Ao",
-        "Imagens Ou Solicitar Nossa Política de Privacidade",
-        "Patrocínio"
       ],
       "status": "resolved"
     },
@@ -292899,7 +292274,6 @@
       ],
       "location_hints": [
         "Read the Briefings (ai-written Summaries, Each With Its Sources):",
-        "Every Active One, Propagated From Public Orbits",
         "the Moonlight Sonata, the Pastoral Symphony, the Hammerklavier Adagio",
         "Ai-written Summaries, Each With Its Sources",
         "Chat",
@@ -292907,7 +292281,8 @@
         "Planet Observatory",
         "Ai Host Tours the Planet's Stories",
         "7 · Ask It In Chat",
-        "Ask"
+        "Ask",
+        "E14"
       ],
       "status": "resolved"
     },
@@ -293135,51 +292510,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "T9ERiyU-q-I",
-      "title": "🔴 Costa Rica Beach Live Cam 24/7 | Playa Hermosa near Jaco | Ocean Sounds, Sunrise & Sunset",
-      "channel_id": "UCpQl8iyncZbhSDL9UmrgLLA",
-      "channel_title": "LocalView",
-      "location": {
-        "lat": -8.4297457,
-        "lng": 127.3248189,
-        "city": null,
-        "region": "Lautém",
-        "country": "TL",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Jaco"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Jaco",
-          "lat": -8.4297457,
-          "lng": 127.3248189,
-          "display_name": "Jaco, Tutuala, Lautém, Timor-Leste",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Jaco"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Ocean Sounds, Sunrise & Sunset",
-        "Costa Rica Beach Playa Hermosa Near Jaco Ocean Sounds, Sunrise & Sunset",
-        "Menu, Open Hours, Happy Hour, Tide",
-        "Jaco",
-        "Costa Rica Beach 24",
-        "Costa Rica Beach",
-        "Playa Hermosa Near Jaco",
-        "Playa Hermosa",
-        "Ocean Sounds",
-        "Sunrise"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "Yn6iuJxPai8",
       "title": "🔴 LIVE Nerja Webcam · Balcón de Europa | Costa del Sol Live Beach Cam 24/7 | meteo365.es",
       "channel_id": "UCKCw1qKElfcxE6A1KefdG5A",
@@ -293329,44 +292659,6 @@
         "Channel",
         "Www.istairport.com",
         "Instagram: Https:"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "ghZYTGxwEbI",
-      "title": "Mert Alabalık Canlı Yayın  Kümbet Uzundere",
-      "channel_id": "UCB1KVRoSsisDhFR4XLM6Kng",
-      "channel_title": "Hasan Yayında Yaylalar Canlı Yayın",
-      "location": {
-        "lat": 40.7007164,
-        "lng": 30.2487872,
-        "city": "Sapanca",
-        "region": "Marmara Bölgesi",
-        "country": "TR",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Yayın"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Yayın",
-          "lat": 40.7007164,
-          "lng": 30.2487872,
-          "display_name": "Yayın, Güldibi, Sapanca, Sakarya, Marmara Bölgesi, 54600, Türkiye",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Yayın"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Mert Alabalık Canlı Yayın Kümbet Uzundere",
-        "Hasan Yayında Yaylalar Canlı Yayın",
-        "Yayın"
       ],
       "status": "resolved"
     },
@@ -294358,51 +293650,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "G7wpfFu-ttw",
-      "title": "🔴 Space Needle LIVE | Christmas Eve in Seattle 🎄 24/7 Skyline Cam + Chill Music",
-      "channel_id": "UCRifZeKFKlNV-tAwRmUYQGQ",
-      "channel_title": "spaceneedlelive",
-      "location": {
-        "lat": 47.6038321,
-        "lng": -122.330062,
-        "city": "Seattle",
-        "region": "Washington",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Seattle"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Seattle",
-          "lat": 47.6038321,
-          "lng": -122.330062,
-          "display_name": "Seattle, King County, Washington, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Seattle"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Your Party, Oregon, United States",
-        "Seattle",
-        "Space Needle",
-        "Christmas Eve In Seattle 24",
-        "Christmas Eve",
-        "7 Skyline + Chill Music",
-        "Skyline",
-        "Music",
-        "Spaceneedlelive",
-        "London"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "xWprVUgRr_c",
       "title": "Melbourne Live Cam 🇦🇺 City Skyline Stream 24/7 | Australia Live Weather & Views",
       "channel_id": "UCpysR79iEQcrrAZEgXSeG5g",
@@ -294659,10 +293906,10 @@
         "단웅이의 단국대 짓기",
         "마인크래프트 야생 자율 건축",
         "단웅이의 단국대 짓기 마인크래프트 야생 자율 건축",
-        "Ask Questions, Oregon, United States",
-        "에이전트",
-        "모드에서",
-        "단국대학교"
+        "단국대학교",
+        "죽전캠퍼스",
+        "앞에서",
+        "블록의"
       ],
       "status": "resolved"
     },
@@ -296653,51 +295900,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "txUTbk5Vt74",
-      "title": "【24H LIVE✨】赵丽颖冯绍峰上演古代宅门爱恋大戏《知否知否应是绿肥红瘦 The Story of Ming Lan》【正午阳光官方频道】",
-      "channel_id": "UCJq6qOdcSF3ZBUeFebC7KFQ",
-      "channel_title": "正午阳光官方频道",
-      "location": {
-        "lat": 24.3906451,
-        "lng": 124.2453517,
-        "city": "石垣市",
-        "region": null,
-        "country": "JP",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Https"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Https, Japan",
-          "lat": 24.3906451,
-          "lng": 124.2453517,
-          "display_name": "Observation tower https://www.ishigaki-airport.co.jp/en/spend/fun/observationdeck.html, 盛山, 石垣市, 沖縄県, 907-8501, 日本",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Https"
-          ]
-        }
-      ],
-      "location_hints": [
-        "正午阳光官方频道",
-        "24h 赵丽颖冯绍峰上演古代宅门爱恋大戏《知否知否应是绿肥红瘦 the story of ming lan》 正午阳光官方频道",
-        "赵丽颖冯绍峰上演古代宅门爱恋大戏《知否知否应是绿肥红瘦 the Story of Ming Lan》",
-        "赵丽颖冯绍峰上演古代宅门爱恋大戏",
-        "知否知否应是绿肥红瘦 the Story of Ming Lan",
-        "Fire Ii",
-        "《知否知否应是绿肥红瘦 the Story of Ming lan》完整版：https:",
-        "完整版",
-        "Https",
-        "Www.youtube.com"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "Z1k0UHiiPV8",
       "title": "[실시간] 서울 한강 라이브 | 집중_감성_경쾌한오후 음악 | 24시간 방송Seoul Live Cam 24/7 Han River| Real-time Korea Skyline",
       "channel_id": "UCdBZr3OUnD6Cix_PY0Xxe2Q",
@@ -298681,51 +297883,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "sTq51WHEpxU",
-      "title": "WebCam Praia Grande AO VIVO: Onda de calor na praia.",
-      "channel_id": "UC8YAup2viRbegzrqjAyEXYA",
-      "channel_title": "Marcelo Praia Grande e Região",
-      "location": {
-        "lat": -24.008979,
-        "lng": -46.4144939,
-        "city": "Praia Grande",
-        "region": "São Paulo",
-        "country": "BR",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Praia Grande"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Praia Grande",
-          "lat": -24.008979,
-          "lng": -46.4144939,
-          "display_name": "Praia Grande, São Paulo, Região Sudeste, Brasil",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Praia Grande"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Transmissão No, Arkansas, United States",
-        "Inscreva, Sergipe, Brazil",
-        "Conecte, Sergipe, Brazil",
-        "Que Acontece Na Orla de Praia Grande, São Paulo, Brazil",
-        "Calor Na Praia",
-        "Praia Grande : Onda de Calor Na Praia",
-        "Praia Grande",
-        "Onda de Calor Na Praia",
-        "Marcelo Praia Grande E Região",
-        "Região"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "QfKwJ4vEmcU",
       "title": "🔴 Ocean Waves for Sleep | Relaxing Beach Sounds with a Dark Screen and Rolling Waves",
       "channel_id": "UCiv2OpktGTYKZueiYyz3XQg",
@@ -298893,15 +298050,15 @@
       ],
       "location_hints": [
         "Guarujá , Praia das Pitangueiras Natureza Linda",
-        "Inscreva, Sergipe, Brazil",
-        "Conecte, Sergipe, Brazil",
-        "Uma das Melhores Praias do, Brazil",
-        "Uma das Melhores Praias do Brasil E",
         "Guarujá",
         "Praia das Pitangueiras Natureza Linda",
         "Marcelo Praia Grande E Região",
         "Região",
-        "Contato Whatshapp"
+        "Um Verdadeiro Espetáculo",
+        "Queima de Fogos Sem Estampido",
+        "Milhares de Pessoas Que Escolheram",
+        "Hoje Não Dá Pra Esquecer",
+        "Outra Praia do Guarujá"
       ],
       "status": "resolved"
     },
@@ -299575,51 +298732,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "mBy55JmbOsE",
-      "title": "🔴 LIVE | Nerja, España 🇪🇸 | Vistas al Mar y Montañas | Mountain & Sea Views  24/7",
-      "channel_id": "UCdaas_sMZlh2blI3mG2kbRw",
-      "channel_title": "NerjaViews",
-      "location": {
-        "lat": 32.4565731,
-        "lng": -85.6806584,
-        "city": "Tuskegee",
-        "region": "Alabama",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Vistas, Alabama, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Vistas, Alabama, United States",
-          "lat": 32.4565731,
-          "lng": -85.6806584,
-          "display_name": "New Vistas, Chief Anderson, Tuskegee, Macon County, Alabama, 36083, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Vistas, Alabama, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Vistas, Alabama, United States",
-        "Nerja, Spain",
-        "Nerja, España",
-        "España",
-        "Nerja, España Vistas Al Mar Y Montañas Mountain & Sea Views",
-        "Horas, Alabama, United States",
-        "Andalucía, Spain",
-        "Little Piece of Southern, Spain",
-        "Burriana Beach Nerjaviews – Discover Nerja, From A Different Perspective",
-        "Discover Nerja, From A Different Perspective"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "dD-V5dn1fPk",
       "title": "❄️ LIVE SMOKIES SNOW WEBCAMS | Gatlinburg, Pigeon Forge & the Great Smoky Mountains",
       "channel_id": "UCmkrIJGuSc0tF1GvdxT51mw",
@@ -299715,39 +298827,39 @@
       "channel_id": "UCRy8oMZ4rp6ihJxkl9_5vDg",
       "channel_title": "The World Right Now",
       "location": {
-        "lat": 19.3207722,
-        "lng": -99.1514678,
-        "city": null,
-        "region": "Ciudad de México",
-        "country": "MX",
+        "lat": 39.1128773,
+        "lng": -77.2176099,
+        "city": "Gaithersburg",
+        "region": "Maryland",
+        "country": "US",
         "level": "place",
         "confidence": 0.8,
         "source": "place-hint-geocoder",
         "renderable": true,
         "evidence": [
-          "Mexico City"
+          "Earth , 24"
         ]
       },
       "location_candidates": [
         {
-          "query": "Mexico City",
-          "lat": 19.3207722,
-          "lng": -99.1514678,
-          "display_name": "Ciudad de México, México",
+          "query": "Earth , 24",
+          "lat": 39.1128773,
+          "lng": -77.2176099,
+          "display_name": "24, Earth Star Court, Amberfield, Kentlands, Gaithersburg, Montgomery County, Maryland, 20878, United States",
           "source": "place-hint-geocoder",
           "evidence": [
-            "Mexico City"
+            "Earth , 24"
           ]
         }
       ],
       "location_hints": [
         "7 ( ) · Satellites, Iss, Day & Night, Earthquakes",
-        "Mexico City",
-        "Kiritimati, Kiribati: Am Et Dec 31 ( Utc), the First Place On Earth",
-        "New York, Toronto & Montréal: Midnight Et ( Utc)",
-        "Mexico City: Am Et Jan 1 ( Utc)",
-        "Gpm Imerg), Noaa (swpc, Gfs, Gml, Ntwc",
-        "Swpc, Gfs, Gml, Ntwc Ptwc Tsunami Centres",
+        "Earth , 24",
+        "Real Clouds From Nasa Satellite Pictures, Refreshed During the Day",
+        "Rain And Snow, Measured By Satellite, A Few Hours Behind",
+        "the International Space Station (in Gold) And About 17,000 Working Satellites",
+        "the Real Night Sky: Stars, Constellations, the Sun And the Moon",
+        "Era5, Climate Pulse",
         "A Window On Our Planet, 24",
         "Earth 24",
         "Earth"
@@ -300124,9 +299236,9 @@
         "Que Queira Ver O Cotidiano No, Brazil",
         "Verão",
         "Tempo Real",
-        "Praia E Sol",
         "Uso E Direitos Autorais",
-        "Turismo E de Entretenimento"
+        "Turismo E de Entretenimento",
+        "Fontes Disponíveis Ao Acesso Público Na"
       ],
       "status": "resolved"
     },
@@ -300856,141 +299968,6 @@
         "Simpang Jumoyo",
         "Channel Official Dinas Perhubungan Kabupaten Magelang",
         "Channel"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "u-sLwxn3Zio",
-      "title": "🔴[LIVE CCTV] JEMBATAN BETENGAN - BUQ DEMAK [02] by DISHUB KAB. DEMAK",
-      "channel_id": "UCKOfl5YTDgc4YQJYnzbJgBw",
-      "channel_title": "CCTV Dishub Demak",
-      "location": {
-        "lat": -6.9230952,
-        "lng": 110.6276667,
-        "city": null,
-        "region": "Jawa Tengah",
-        "country": "ID",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Demak, Indonesia"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Demak, Indonesia",
-          "lat": -6.9230952,
-          "lng": 110.6276667,
-          "display_name": "Demak, Jawa Tengah, Indonesia",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Demak, Indonesia"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Demak, Indonesia",
-        "Jembatan Betengan - Buq Demak",
-        "Jembatan Betengan",
-        "Buq Demak",
-        "By Dishub Kab. Demak",
-        "Dishub Kab",
-        "Demak",
-        "Dishub Demak",
-        "Sypport By Dinas Perhubungan Kabupaten Demak",
-        "Sypport"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "KS9fVetSffo",
-      "title": "🔴[LIVE CCTV] SIMPANG 6 ALUN-ALUN KEJAKSAAN - TAMAN PKK DEMAK [02] by DISHUB KAB. DEMAK",
-      "channel_id": "UCKOfl5YTDgc4YQJYnzbJgBw",
-      "channel_title": "CCTV Dishub Demak",
-      "location": {
-        "lat": -6.9230952,
-        "lng": 110.6276667,
-        "city": null,
-        "region": "Jawa Tengah",
-        "country": "ID",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Demak, Indonesia"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Demak, Indonesia",
-          "lat": -6.9230952,
-          "lng": 110.6276667,
-          "display_name": "Demak, Jawa Tengah, Indonesia",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Demak, Indonesia"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Demak, Indonesia",
-        "Simpang 6 Alun-alun Kejaksaan - Taman Pkk Demak",
-        "Simpang",
-        "Alun-alun Kejaksaan",
-        "Taman Pkk Demak",
-        "By Dishub Kab. Demak",
-        "Dishub Kab",
-        "Demak",
-        "Simpang 6 Alun-alun Kejaksaan",
-        "Dishub Demak"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "ZbuhHJysJzU",
-      "title": "🔴[LIVE CCTV] JL. PANTURA ONGGORAWE JEMBATAN [1] by DISHUB KAB. DEMAK",
-      "channel_id": "UCq98H_F-q68aUmEGxaVAJ7A",
-      "channel_title": "CCTV DISHUB KAB. DEMAK",
-      "location": {
-        "lat": -6.9230952,
-        "lng": 110.6276667,
-        "city": null,
-        "region": "Jawa Tengah",
-        "country": "ID",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Demak, Indonesia"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Demak, Indonesia",
-          "lat": -6.9230952,
-          "lng": 110.6276667,
-          "display_name": "Demak, Jawa Tengah, Indonesia",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Demak, Indonesia"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Demak, Indonesia",
-        "Jl. Pantura Onggorawe Jembatan",
-        "Pantura Onggorawe Jembatan",
-        "By Dishub Kab. Demak",
-        "Dishub Kab",
-        "Demak",
-        "Dishub Kab. Demak",
-        "Support By Dinas Perhubungan Kabupaten Demak",
-        "Support",
-        "Dinas Perhubungan Kabupaten Demak"
       ],
       "status": "resolved"
     },
@@ -301810,51 +300787,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "-y476NPmw2c",
-      "title": "🔴 LIVE: - RAIN WATCH Downtown Los Angeles | DTLA Skyline Cam (12/30/26)",
-      "channel_id": "UCuGJHbJLvVW2JqKNzhBSu6g",
-      "channel_title": "DTLA Live Feed",
-      "location": {
-        "lat": 36.1685037,
-        "lng": -115.1389583,
-        "city": "Las Vegas",
-        "region": "Nevada",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Feed"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Feed",
-          "lat": 36.1685037,
-          "lng": -115.1389583,
-          "display_name": "Fremont East Entertainment District, Downtown Las Vegas, Las Vegas, Clark County, Nevada, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Feed"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Desktop, Oregon, United States",
-        "Fireworks, Oregon, United States",
-        ": - Rain Watch Downtown Los Angeles",
-        "Watch Downtown Los Angeles",
-        "Dtla Skyline (12",
-        "Dtla Skyline",
-        ": - Rain Watch Downtown Los Angeles Dtla Skyline (12 30 26)",
-        "Dtla Feed",
-        "Feed",
-        "the Skyline May Appear"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "nZ0yxYtUj1o",
       "title": "City of Des Moines Skyline Camera",
       "channel_id": "UCuAa7DaemcOS_q6Ql9Qo5Yg",
@@ -302321,43 +301253,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "EZkAiihkM2I",
-      "title": "Campus Point Surf Cam",
-      "channel_id": "UCxd6_Ql2p4OoSXbKZGP0bmg",
-      "channel_title": "GRIT",
-      "location": {
-        "lat": 38.9953683,
-        "lng": 21.9877132,
-        "city": null,
-        "region": null,
-        "country": "GR",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Grit"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Grit",
-          "lat": 38.9953683,
-          "lng": 21.9877132,
-          "display_name": "Ελλάς",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Grit"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Campus Point Surf",
-        "Grit"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "lt-LSQlG4gE",
       "title": "HAWAII 4K Aerial 🇺🇸 The Royal Hawaiian, Waikiki Surf & Honolulu’s Oceanfront",
       "channel_id": "UCtWpq3WyZlVrCWt4m-LR75g",
@@ -302669,51 +301564,6 @@
         "Lounge",
         "Seaside Lounge",
         "Anytime"
-      ],
-      "status": "resolved"
-    },
-    {
-      "video_id": "Yjp2NWarT4c",
-      "title": "三浦南下浦町上宮田海岸ライブカメラ",
-      "channel_id": "UCxJsV0cC1QvmPxronyfsacg",
-      "channel_title": "三浦南下浦町上宮田海岸ライブカメラ",
-      "location": {
-        "lat": 35.1441984,
-        "lng": 139.6207589,
-        "city": "三浦市",
-        "region": null,
-        "country": "JP",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "三浦市"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "三浦市",
-          "lat": 35.1441984,
-          "lng": 139.6207589,
-          "display_name": "三浦市, 神奈川県, 238-0298, 日本",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "三浦市"
-          ]
-        }
-      ],
-      "location_hints": [
-        "三浦南下浦町上宮田海岸ライブカメラ",
-        "を擁する三浦市",
-        "方を海に囲まれた三浦市",
-        "三浦市",
-        "ライブカメラ映像について",
-        "現在の配信は、の定点ライブカメラ映像です。 地域の交通状況や天候、街の様子などの確認にご活用ください。",
-        "現在の配信は",
-        "の定点ライブカメラ映像です",
-        "地域の交通状況や天候",
-        "街の様子などの確認にご活用ください"
       ],
       "status": "resolved"
     },
@@ -303050,51 +301900,6 @@
       },
       "location_candidates": [],
       "location_hints": [],
-      "status": "resolved"
-    },
-    {
-      "video_id": "3x2kkvykdco",
-      "title": "New Year 2027 Live - New Year Fireworks Around The World",
-      "channel_id": "UCrjyygMS1KNuL10AT5AIcBQ",
-      "channel_title": "Livestream Events",
-      "location": {
-        "lat": -36.852095,
-        "lng": 174.7631803,
-        "city": "Auckland",
-        "region": "Auckland",
-        "country": "NZ",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Auckland, New Zealand"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Auckland, New Zealand",
-          "lat": -36.852095,
-          "lng": 174.7631803,
-          "display_name": "Auckland, Waitematā, Auckland, 1010, New Zealand / Aotearoa",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Auckland, New Zealand"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Auckland, New Zealand",
-        "Sydney, Australia",
-        "Seoul, South Korea",
-        "Hong Kong Bangkok, Thailand",
-        "Uae Qatar Athens, Greece",
-        "Berlin, Germany",
-        "London, United Kingdom",
-        "Rio de Janeiro, Brazil",
-        "the Uk",
-        "New Year 2027 - New Year Fireworks Around the World"
-      ],
       "status": "resolved"
     },
     {
@@ -303714,43 +302519,18 @@
       "channel_id": "UCVqR50fZNSQe0yU7AjyGeUg",
       "channel_title": "luv2travell",
       "location": {
-        "lat": 52.0468659,
-        "lng": -0.7826198,
-        "city": "Milton Keynes",
-        "region": "England",
-        "country": "GB",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
+        "lat": 40.7579747,
+        "lng": -73.9855426,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
         "renderable": true,
         "evidence": [
-          "Travell"
+          "YouTube recordingDetails.location"
         ]
       },
-      "location_candidates": [
-        {
-          "query": "Travell",
-          "lat": 52.0468659,
-          "lng": -0.7826198,
-          "display_name": "Travell Court, Rooksley, Bradwell, Wolverton, Milton Keynes, City of Milton Keynes, England, MK13 9DY, United Kingdom",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Travell"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Join, Maine, United States",
-        "Let, Maine, United States",
-        "Destinations Across the, United States",
-        ": Times Square Nyc Walking Around Hours Before the 2027 New Year's Eve Ball Drop!",
-        "Luv Travell",
-        "Travell",
-        "Luv2travell",
-        "New York City",
-        "the Streets of New York City",
-        "the Comments"
-      ],
+      "location_candidates": [],
+      "location_hints": [],
       "status": "resolved"
     },
     {
@@ -303844,26 +302624,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "rEbPyOXX5oo",
-      "title": "🔴 LIVE | New Year's Eve in Istanbul 🇹🇷 2027 | Welcome the New Year Together!",
-      "channel_id": "UCZuzomlSR0IuRYRTh5BtusQ",
-      "channel_title": "MJ Walking Tours",
-      "location": {
-        "lat": 41.0082376,
-        "lng": 28.9783589,
-        "level": "gps",
-        "confidence": 1.0,
-        "source": "youtube-recordingDetails",
-        "renderable": true,
-        "evidence": [
-          "YouTube recordingDetails.location"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [],
-      "status": "resolved"
-    },
-    {
       "video_id": "tUZsMP_NWoQ",
       "title": "🔴 LIVE: Amsterdam New Year's Eve 2027 🎆 | Fireworks & City Walk",
       "channel_id": "UCK55q-7SjiqlONJuCF-qHgg",
@@ -303896,15 +302656,15 @@
       ],
       "location_hints": [
         "Redistributed, Oregon, United States",
-        "Join, Maine, United States",
-        "Amsterdam City Center, Netherlands",
+        "City Walk Amsterdam City Center, Netherlands",
         "the, Netherlands",
         ": Amsterdam New Year's Eve 2027",
         "Amsterdam New Year's Eve",
         "Fireworks & City Walk",
         "Fireworks",
         "City Walk",
-        "Joe Adam"
+        "Joe Adam",
+        "Adam"
       ],
       "status": "resolved"
     },
@@ -304049,10 +302809,10 @@
       "channel_id": "UCaFGDBmGK_jw66u3av2Ysjw",
       "channel_title": "MacRumors",
       "location": {
-        "lat": 23.8300338,
-        "lng": 87.4523156,
-        "city": "Buzrurchandra",
-        "region": "West Bengal",
+        "lat": 21.1310356,
+        "lng": 84.9900017,
+        "city": null,
+        "region": "Odisha",
         "country": "IN",
         "level": "place",
         "confidence": 0.8,
@@ -304065,9 +302825,9 @@
       "location_candidates": [
         {
           "query": "Https",
-          "lat": 23.8300338,
-          "lng": 87.4523156,
-          "display_name": "Bakreshwar TPS, Buzrurchandra, Dubrajpur, Birbhum, West Bengal, India",
+          "lat": 21.1310356,
+          "lng": 84.9900017,
+          "display_name": "Angul power station, Kaniha, Angul, Odisha, India",
           "source": "place-hint-geocoder",
           "evidence": [
             "Https"
@@ -304644,51 +303404,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "qiHZhXCozT8",
-      "title": "🔴 LIVE Sydney New Year 2027 🎆 | Spectacular Fireworks & Midnight Countdown 🇦🇺 | SkylineWebcams",
-      "channel_id": "UC2WMV4vCYurHdHPd9pCqYSg",
-      "channel_title": "SkylineWebcams",
-      "location": {
-        "lat": -33.8698439,
-        "lng": 151.2082848,
-        "city": "Sydney",
-        "region": "New South Wales",
-        "country": "AU",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Sydney, Australia"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Sydney, Australia",
-          "lat": -33.8698439,
-          "lng": 151.2082848,
-          "display_name": "Sydney, New South Wales, Australia",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "Sydney, Australia"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Sydney, Australia",
-        "Sydney New Year 2027",
-        "Sydney New Year",
-        "Spectacular Fireworks & Midnight Countdown 🇦🇺",
-        "Spectacular Fireworks",
-        "Midnight Countdown",
-        "Skylinewebcams",
-        "Sydney",
-        "the",
-        "All of Us"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "XkwbxSAQhNE",
       "title": "Hollywood 101 Live — 4K Hollywood Freeway & Skyline Cam",
       "channel_id": "UCncmRDcUhFxjDQIvfceWrtA",
@@ -305215,51 +303930,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "vs4DaO2rJZU",
-      "title": "EarthCam Live: Times Square Skywalk",
-      "channel_id": "UC6qrG3W8SMK0jior2olka3g",
-      "channel_title": "EarthCam",
-      "location": {
-        "lat": 40.7127281,
-        "lng": -74.0060152,
-        "city": "New York",
-        "region": "New York",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "New York City"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "New York City",
-          "lat": 40.7127281,
-          "lng": -74.0060152,
-          "display_name": "New York, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "New York City"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Earthcam : Times Square Skywalk",
-        "Earthcam",
-        "Times Square Skywalk",
-        "New York City",
-        "the City",
-        "Glass Walkway High Above the City",
-        "One Times Square",
-        "Midnight Et",
-        "the Street",
-        "the Background"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "Nr_8fCMJEjw",
       "title": "LIVE: Times Square New Year's Eve 2027 ball drop in New York City",
       "channel_id": "UCrlIS7z20CnVaCrMvdkig_g",
@@ -305350,51 +304020,6 @@
       "status": "resolved"
     },
     {
-      "video_id": "hLJcoWuwiXo",
-      "title": "WATCH LIVE: New Year's Eve fireworks around the World, Times Square NYE ball drop & more",
-      "channel_id": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "channel_title": "LiveNOW from FOX",
-      "location": {
-        "lat": 37.7879363,
-        "lng": -122.4075201,
-        "city": "San Francisco",
-        "region": "California",
-        "country": "US",
-        "level": "place",
-        "confidence": 0.8,
-        "source": "place-hint-geocoder",
-        "renderable": true,
-        "evidence": [
-          "san Francisco, California, United States"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "san Francisco, California, United States",
-          "lat": 37.7879363,
-          "lng": -122.4075201,
-          "display_name": "San Francisco, California, United States",
-          "source": "place-hint-geocoder",
-          "evidence": [
-            "san Francisco, California, United States"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Watch : New Year's Eve Fireworks Around the World, Times Square Nye Ball Drop & More",
-        "san Francisco, California, United States",
-        "Seattle, Washington, United States",
-        "Auckland, New Zealand",
-        "Sydney, Australia",
-        "Tokyo, Japan",
-        "Bangkok, Thailand",
-        "Athens, Greece",
-        "Rio de Janeiro, Brazil",
-        "Malaysia"
-      ],
-      "status": "resolved"
-    },
-    {
       "video_id": "D9AskIvSBsw",
       "title": "Live Stream — Public Square, Watertown NY",
       "channel_id": "UCr7fDhVsKZw-Gayfgdl0jfg",
@@ -305457,6 +304082,2513 @@
       },
       "location_candidates": [],
       "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "XG64i6csbqw",
+      "title": "✈️ LIVE January 1 | Maho Beach | SXM Airport St. Maarten (with ATC & Jetblasts)",
+      "channel_id": "UCRjMuOBDCfSsCNIe2p0_tdg",
+      "channel_title": "SHOWME Caribbean",
+      "location": {
+        "lat": 48.4348922,
+        "lng": 35.059621,
+        "city": "Дніпро",
+        "region": "Дніпропетровська область",
+        "country": "UA",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "January 1"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "January 1",
+          "lat": 48.4348922,
+          "lng": 35.059621,
+          "display_name": "1, Подвійна вулиця, Соборний район, Дніпро, Дніпровська міська громада, Дніпровський район, Дніпропетровська область, 49000, Україна",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "January 1"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Your Window To the Caribbean. , 24",
+        "January 1",
+        "January",
+        "Maho Beach",
+        "Sxm Airport st. Maarten (with Atc & Jetblasts)",
+        "Sxm Airport st. Maarten",
+        "Atc",
+        "Jetblasts",
+        "With Atc & Jetblasts",
+        "January 1 Maho Beach Sxm Airport st. Maarten (with Atc & Jetblasts)"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "bLY9v1IwBGI",
+      "title": "🔴LIVE LOS ANGELES (LAX) AIRPORT STORM COVERAGE! (January 1st, 2027)",
+      "channel_id": "UCZpB0MKAHs4k_TTpHllCLSQ",
+      "channel_title": "AIRLINE VIDEOS",
+      "location": {
+        "lat": 50.8147565,
+        "lng": -2.0893436,
+        "city": "Shapwick",
+        "region": "England",
+        "country": "GB",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "January 1st, 2027"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "January 1st, 2027",
+          "lat": 50.8147565,
+          "lng": -2.0893436,
+          "display_name": "Residents of Shapwick January 1st 2000, Church Street, Shapwick, Dorset, England, DT11 9LA, United Kingdom",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "January 1st, 2027"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Los Angeles (lax) Airport Storm Coverage! (january 1st, 2027)",
+        "January 1st, 2027",
+        "Spamming, Oregon, United States",
+        "Tip, Oregon, United States",
+        "Los Angeles, California, United States",
+        "Los Angeles",
+        "Lax",
+        "Airport Storm Coverage",
+        "January",
+        "Airline Videos"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "rGObgfx2Mj0",
+      "title": "Heathrow Airport Live -  CROSSWIND Friday 1st January 2027",
+      "channel_id": "UC6q_hfBThkGdmQ5Vb4kWjWA",
+      "channel_title": "Flight Focus 365",
+      "location": {
+        "lat": 51.4679903,
+        "lng": -0.4550471,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "m5v1TQFsYuI",
+      "title": "🔴 LIVE 24/7 Lisbon Airport Live Cam 01.01.2027 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo",
+      "channel_id": "UC0R-K3crhMX9jzswbmfIORw",
+      "channel_title": "AVIAÇÃO TV",
+      "location": {
+        "lat": 38.7809981,
+        "lng": -9.1318608,
+        "city": "Lisboa",
+        "region": null,
+        "country": "PT",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Lisbon Airport"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Lisbon Airport",
+          "lat": 38.7809981,
+          "lng": -9.1318608,
+          "display_name": "Aeroporto Humberto Delgado, Alameda das Comunidades Portuguesas, Olivais, Lisboa, 1700-111, Portugal",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Lisbon Airport"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Possível Apoie O Canal Tornando, Sergipe, Brazil",
+        "C7h3k Subscreva O Canal, Apoie A Aviação Tv Em: Https:",
+        "7 Lisbon Airport 01.01.2027",
+        "Lisbon Airport",
+        "Plane Spotting",
+        "Direto Aeroporto Lisboa",
+        "Lisbon Airport 01.01.2027 Plane Spotting Direto Aeroporto Lisboa",
+        "Aviação",
+        "Aviação Tv",
+        "Airport Video Comentários"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "YVg5nKYqVOc",
+      "title": "SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport",
+      "channel_id": "UCNZCKDhAVtbh7sddChTxI7w",
+      "channel_title": "SBGR LIVE",
+      "location": {
+        "lat": -1.4074113,
+        "lng": -48.4585807,
+        "city": "Belém",
+        "region": "Pará",
+        "country": "BR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "de Aeroportos do, Brazil"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "de Aeroportos do, Brazil",
+          "lat": -1.4074113,
+          "lng": -48.4585807,
+          "display_name": "Comissão de Aeroportos da Região Amazônica (COMARA), 7115, Avenida Pedro Álvares Cabral, Marambaia, Sacramenta, Belém, Pará, Região Norte, 66615-065, Brasil",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "de Aeroportos do, Brazil"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Acabei de Postar, Maine, United States",
+        "Vários Lugares do, Brazil",
+        "de Aeroportos do, Brazil",
+        "Guarulhos É O Principal Aeroporto do Brasil",
+        "Aeroportos do Brasil",
+        "Sbgrlive A Verdadeira História da Sbgr , Aonde E Como Tudo Começou - Https:",
+        "Ex: Acessa O Meu, Acabei de Postar, Me Segue Lá No E Etc",
+        "Que Vocês Veem Atualmente No, Brazil",
+        "Guarulhos Ao",
+        "Sbgr - Aeroporto Internacional de Guarulhos - Gru Airport"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "q69Vfmd8VQg",
+      "title": "🔴 LIVE: Plane Spotting at PDX - New Years Special ✈️ Portland, OR",
+      "channel_id": "UCviTwHrv9wPN3FrobDLmmpQ",
+      "channel_title": "Pretend Media",
+      "location": {
+        "lat": 45.5852698,
+        "lng": -122.5917184,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "4iz6fioWQek",
+      "title": "👉 🔴 LIVE Heathrow Plane Spotting ✈️ Landings & Takeoffs (LHR) | 1 JAN 2027",
+      "channel_id": "UCrRi157wAo3ibI1PUGWiFtQ",
+      "channel_title": "Little & Great Adventures",
+      "location": {
+        "lat": 51.4679903,
+        "lng": -0.4550471,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "hXMKSrKSRNs",
+      "title": "NEW Years PTFS Live Plane Spotting",
+      "channel_id": "UCEAVTRWmsXXAb5wowWPn3fg",
+      "channel_title": "Teusify",
+      "location": {
+        "lat": 44.9675818,
+        "lng": -88.4269462,
+        "city": "Town of How",
+        "region": "Wisconsin",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "How"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "How",
+          "lat": 44.9675818,
+          "lng": -88.4269462,
+          "display_name": "Town of How, Oconto County, Wisconsin, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "How"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Follow, Maine, United States",
+        "How To Join the Private Server (pc, Mobile & Tablet): Server Link: Https:",
+        "Pc, Mobile & Tablet",
+        "Chrome, Safari, Firefox, Etc",
+        "New Years Ptfs Plane Spotting",
+        "Teusify",
+        "the Bottom of the Game Page",
+        "Your Roblox Settings",
+        "How",
+        "Join the Private Server"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "KWc-aLOqleg",
+      "title": "🔴 LIVE Plane Spotting at Seattle Sea-Tac Airport (SEA) | 4K + ATC | Mount Rainier",
+      "channel_id": "UCd_3V9NcjEJ8ndwmtpexGkQ",
+      "channel_title": "Rainier Aviation",
+      "location": {
+        "lat": 45.5203365,
+        "lng": 141.9379152,
+        "city": "稚内市",
+        "region": "北海道地方",
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Korean Air, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Korean Air, Japan",
+          "lat": 45.5203365,
+          "lng": 141.9379152,
+          "display_name": "祈りの塔, 国道238号, 宗谷岬, 稚内市, 宗谷総合振興局, 北海道, 北海道地方, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Korean Air, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Korean Air, Japan",
+        "Airlines, Singapore",
+        "Seattle Sea-tac Airport",
+        "Plane Spotting At Seattle Sea-tac Airport (sea)",
+        "Plane Spotting",
+        "Sea",
+        "+ Atc",
+        "Atc",
+        "Mount Rainier",
+        "Plane Spotting At Seattle Sea-tac Airport (sea) + Atc Mount Rainier"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "vFOmxxFoWMw",
+      "title": "🔴 JFK Airport LIVE Stream | New York 3D Flight Tracker & Plane Spotting",
+      "channel_id": "UCvwqxZhtbVloQPRVppozN2A",
+      "channel_title": "Plane Spotting JFK LAX O'Hare Haneda",
+      "location": {
+        "lat": 36.8167684,
+        "lng": -76.3549042,
+        "city": "Portsmouth",
+        "region": "Virginia",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Airline, Oregon, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Airline, Oregon, United States",
+          "lat": 36.8167684,
+          "lng": -76.3549042,
+          "display_name": "Airline Boulevard, Oregon Acres, Portsmouth, Virginia, 23701, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Airline, Oregon, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Airline, Oregon, United States",
+        "International Flights Approach New York Over, Jamaica",
+        "Go-arounds And Unusual Approaches, Replayed",
+        "Rare Heavies (747, A380, 777), Cargo Jets And Special Liveries",
+        "A Whole Day At the Airport, Compressed",
+        "A 3d View of Lax, And Ord 24",
+        "747, A380, 777",
+        "Jfk Airport Stream",
+        "Jfk Airport",
+        "New York 3d Flight Tracker & Plane Spotting"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "keOwLfOXFPA",
+      "title": "LIVE Tulsa International Airport Plane Spotting",
+      "channel_id": "UC2C-KZMT81_-FlFMoMu9rvA",
+      "channel_title": "TulsaAirports",
+      "location": {
+        "lat": 36.2010229,
+        "lng": -95.8868292,
+        "city": "Tulsa",
+        "region": "Oklahoma",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Tulsa International Airport"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Tulsa International Airport",
+          "lat": 36.2010229,
+          "lng": -95.8868292,
+          "display_name": "Tulsa International Airport, East 46th Street North, Mingo, Tulsa, Oklahoma, 74117, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Tulsa International Airport"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Tulsa International Airport Plane Spotting",
+        "Tulsaairports",
+        "Streaming of the Tulsa International Airport's Airfield Operations",
+        "of the Tulsa International Airport's Airfield Operations",
+        "Tulsa International Airport",
+        "Tul",
+        "Rvs",
+        "Tait"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "P51PzLdnvTs",
+      "title": "🔴 LAX Airport LIVE | Los Angeles 3D Flight Tracker & Plane Spotting",
+      "channel_id": "UCvwqxZhtbVloQPRVppozN2A",
+      "channel_title": "Plane Spotting JFK LAX O'Hare Haneda",
+      "location": {
+        "lat": 36.8167684,
+        "lng": -76.3549042,
+        "city": "Portsmouth",
+        "region": "Virginia",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Airline, Oregon, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Airline, Oregon, United States",
+          "lat": 36.8167684,
+          "lng": -76.3549042,
+          "display_name": "Airline Boulevard, Oregon Acres, Portsmouth, Virginia, 23701, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Airline, Oregon, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Airline, Oregon, United States",
+        "Go-arounds And Unusual Approaches, Replayed",
+        "Rare Heavies (747, A380, 777), Cargo Jets And Special Liveries",
+        "A Whole Day At the Airport, Compressed",
+        "A 3d View of Lax, And Ord 24",
+        "747, A380, 777",
+        "Lax Airport",
+        "Los Angeles 3d Flight Tracker & Plane Spotting",
+        "Los Angeles",
+        "Flight Tracker"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "Qt7uKpfBZ1E",
+      "title": "🔴 Manchester Airport LIVE (MAN) | 3D Flight Tracker & Plane Spotting",
+      "channel_id": "UCvwqxZhtbVloQPRVppozN2A",
+      "channel_title": "Plane Spotting JFK LAX O'Hare Haneda",
+      "location": {
+        "lat": 39.8277102,
+        "lng": 64.386479,
+        "city": "Dehcha",
+        "region": "Buxoro Viloyati",
+        "country": "UZ",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "747, A380, 777"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "747, A380, 777",
+          "lat": 39.8277102,
+          "lng": 64.386479,
+          "display_name": "A380, Dehcha, Buxoro tumani, Buxoro Viloyati, 700100, Oʻzbekiston",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "747, A380, 777"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Nats Uk Aip Egcc Ad",
+        "Www.nationalarchives.gov.uk",
+        "Go-arounds And Unusual Approaches, Replayed",
+        "Rare Heavies (747, A380, 777), Cargo Jets And Special Liveries",
+        "A Whole Day At the Airport, Compressed",
+        "A 3d View of Lax, And Ord 24",
+        "747, A380, 777",
+        "Manchester Airport (man)",
+        "Manchester Airport",
+        "Man"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "7q3ssQTtuXQ",
+      "title": "成田空港 ライブカメラ配信中 3D｜リアルタイム航空無線・天気 ATC/WX【Narita Airport Live】",
+      "channel_id": "UCHB8-XbfawI0QsLTryrRnUA",
+      "channel_title": "Live 3D Airport ATC + WX",
+      "location": {
+        "lat": 34.809872,
+        "lng": 135.5230248,
+        "city": "吹田市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "へようこそ"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "へようこそ",
+          "lat": 34.809872,
+          "lng": 135.5230248,
+          "display_name": "ソラード（森の空中観察路）へようこそ, 上津道, 山田北, 吹田市, 大阪府, 565-0825, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "へようこそ"
+          ]
+        }
+      ],
+      "location_hints": [
+        "成田空港 ライブカメラ配信中 3d｜リアルタイム航空無線・天気 Atc",
+        "成田空港 ライブカメラ配信中",
+        "リアルタイム航空無線",
+        "成田空港 ライブカメラ配信中 3d｜リアルタイム航空無線・天気 atc wx narita airport",
+        "Plane Spotters, Oregon, United States",
+        "空の旅を、かつてない臨場感で。 「 3d Airport Atc + wx」へようこそ。 日本の玄関口・**成田国際空港（rjaa",
+        "空の旅を",
+        "かつてない臨場感で",
+        "へようこそ",
+        "日本の玄関口"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "AogzQ0bLdOU",
+      "title": "【LIVE配信】宮崎空港　現在の状況　＃MRTニュース　＃宮崎　 #宮崎県　#ライブカメラ",
+      "channel_id": "UCET0Zu3i8I0mwh2yDDy6vfQ",
+      "channel_title": "ＭＲＴ宮崎放送",
+      "location": {
+        "lat": 32.097681,
+        "lng": 131.294542,
+        "city": null,
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "宮崎県"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "宮崎県",
+          "lat": 32.097681,
+          "lng": 131.294542,
+          "display_name": "宮崎県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "宮崎県"
+          ]
+        }
+      ],
+      "location_hints": [
+        "宮崎空港 現在の状況 ＃mrtニュース ＃宮崎 #宮崎県 #ライブカメラ",
+        "宮崎空港 現在の状況",
+        "mrtニュース",
+        "宮崎県",
+        "ライブカメラ",
+        "live配信 宮崎空港 現在の状況 ＃mrtニュース ＃宮崎 #宮崎県 #ライブカメラ",
+        "お知らせ",
+        "災害時などは特別番組を配信する場合があります ご了承ください。",
+        "災害時などは特別番組を配信する場合があります ご了承ください",
+        "お知らせ 災害時などは特別番組を配信する場合があります ご了承ください。"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "ZrcscmsH9Io",
+      "title": "Live ✈️ London City Airport (LCY) Webcam | Steep Takeoffs & Landings",
+      "channel_id": "UCG-Icsd_kbKnt9QraydFQPQ",
+      "channel_title": "Beach Life Cams",
+      "location": {
+        "lat": 51.5051411,
+        "lng": 0.0520619,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "z55rcwWpx7A",
+      "title": "BRADFORD Demolition Webcam LIVE - Channel 2",
+      "channel_id": "UCPOLR_BH3cDjamDIxEisfsA",
+      "channel_title": "Bradford Broadband Systems",
+      "location": {
+        "lat": 53.7937996,
+        "lng": -1.7563583,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "xXcblObug_g",
+      "title": "【24時間ライブカメラ】箕面市・阪大跡地 巨大データセンター建設現場｜住民の暮らしはどうなるのか！",
+      "channel_id": "UCtOJi4O2avMlMWQ_PflZ7ow",
+      "channel_title": "箕面市乱開発 データーセンター　コストコ誘致",
+      "location": {
+        "lat": 34.8269554,
+        "lng": 135.4704617,
+        "city": "箕面市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "箕面市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "箕面市",
+          "lat": 34.8269554,
+          "lng": 135.4704617,
+          "display_name": "箕面市, 大阪府, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "箕面市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "箕面市",
+        "24時間ライブカメラ",
+        "箕面市・阪大跡地 巨大データセンター建設現場｜住民の暮らしはどうなるのか！",
+        "阪大跡地 巨大データセンター建設現場",
+        "住民の暮らしはどうなるのか",
+        "24時間ライブカメラ 箕面市・阪大跡地 巨大データセンター建設現場｜住民の暮らしはどうなるのか！",
+        "箕面市乱開発 データーセンター コストコ誘致",
+        "コストコ誘致",
+        "この土地は箕面市",
+        "というのが市"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "S_MUN3feGgw",
+      "title": "【生配信】豪雪地帯・十日町市のリアルな降雪状況｜除雪センター",
+      "channel_id": "UC2d14AweoCs9KJ2S9eOnbJQ",
+      "channel_title": "沖建設モバイル",
+      "location": {
+        "lat": 37.134697,
+        "lng": 138.7559404,
+        "city": "十日町市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "十日町市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "十日町市",
+          "lat": 37.134697,
+          "lng": 138.7559404,
+          "display_name": "十日町, 十日町駅西口広場, 稲荷町三丁目南, 稲荷町三丁目本通り, 十日町市, 新潟県, 948-0061, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "十日町市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "十日町市",
+        "豪雪地帯・十日町市のリアルな降雪状況｜除雪センター",
+        "十日町市のリアルな降雪状況",
+        "除雪センター",
+        "生配信 豪雪地帯・十日町市のリアルな降雪状況｜除雪センター",
+        "沖建設モバイル",
+        "新潟県十日町市",
+        "生配信",
+        "豪雪地帯",
+        "Www.okikensetsu.com"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "ZHzQLK71qqk",
+      "title": "【ふじみ野市 上福岡駅】 ライブカメラ｜東武東上線 池袋方面 （2027/1/1 19:25-）",
+      "channel_id": "UCJLpKOb6re6_Ey3pgbBWI9w",
+      "channel_title": "ふじみ野太郎",
+      "location": {
+        "lat": 35.8794749,
+        "lng": 139.5195441,
+        "city": "ふじみ野市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "ふじみ野市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "ふじみ野市",
+          "lat": 35.8794749,
+          "lng": 139.5195441,
+          "display_name": "ふじみ野市, 埼玉県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "ふじみ野市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "ふじみ野市",
+        "ふじみ野市 上福岡駅",
+        "ライブカメラ｜東武東上線 池袋方面 （2027",
+        "ライブカメラ",
+        "ふじみ野市 上福岡駅 ライブカメラ｜東武東上線 池袋方面 （ ）",
+        "ふじみ野太郎",
+        "Saitama, Japan",
+        "東武東上線「上福岡駅」池袋方面ホーム側を映す",
+        "池袋方面ホーム側を映す",
+        "鉄道ライブカメラ（train ）"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "L8hZmfwy6yU",
+      "title": "ライブカメラ　北陸朝日放送（金沢市）本社前 HAB LIVE camera",
+      "channel_id": "UCt6LB-BvEmDm-oWbe_TO7mw",
+      "channel_title": "北陸朝日放送公式チャンネル",
+      "location": {
+        "lat": 36.561627,
+        "lng": 136.6568822,
+        "city": "金沢市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "金沢市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "金沢市",
+          "lat": 36.561627,
+          "lng": 136.6568822,
+          "display_name": "金沢市, 石川県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "金沢市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "金沢市",
+        "ライブカメラ 北陸朝日放送（金沢市）本社前 Hab",
+        "ライブカメラ 北陸朝日放送",
+        "北陸朝日放送公式チャンネル",
+        "石川県のテレビ朝日系列の放送局、hab北陸朝日放送の公式チャンネルです。 石川県内のライブ映像などを提供しています。",
+        "石川県のテレビ朝日系列の放送局",
+        "hab北陸朝日放送の公式チャンネルです",
+        "石川県内のライブ映像などを提供しています",
+        "本社前 Hab",
+        "提供：hab北陸朝日放送 Https:"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "GjXBXz5dl6E",
+      "title": "【親戚不計較】陪你鬥嘴鼓 | 24H不斷電馬拉松LIVE | 卓勝利 李王羅 潘麗麗 沛小嵐 | 四季線上",
+      "channel_id": "UCFvYg-djlLS2pDmdmflyNFg",
+      "channel_title": "四季線上4gTV",
+      "location": {
+        "lat": 52.1686517,
+        "lng": 20.7703023,
+        "city": "Pruszków",
+        "region": "województwo mazowieckie",
+        "country": "PL",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Gtv"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Gtv",
+          "lat": 52.1686517,
+          "lng": 20.7703023,
+          "display_name": "GTV, Gąsin, Pruszków, powiat pruszkowski, województwo mazowieckie, Polska",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Gtv"
+          ]
+        }
+      ],
+      "location_hints": [
+        "親戚不計較",
+        "陪你鬥嘴鼓",
+        "24h不斷電馬拉松live",
+        "卓勝利 李王羅 潘麗麗 沛小嵐",
+        "四季線上",
+        "親戚不計較 陪你鬥嘴鼓 24h不斷電馬拉松live 卓勝利 李王羅 潘麗麗 沛小嵐 四季線上",
+        "四季線上 Gtv",
+        "Gtv",
+        "四季線上4gtv",
+        "#親戚不計較 # #直播 #長壽劇 #台劇 #懷舊經典 #fasttv #四季線上"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "CnYi4FWPLTo",
+      "title": "🔴Live🔴East Norden, California /Donner Pass Summit (UNION PACIFIC'S ROSEVILLE SUB)",
+      "channel_id": "UCYiCCZin0P_evnq3y1TOjzQ",
+      "channel_title": "RRphotographer",
+      "location": {
+        "lat": 53.5942039,
+        "lng": 7.2067435,
+        "city": "Norden",
+        "region": "Niedersachsen",
+        "country": "DE",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Norden"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Norden",
+          "lat": 53.5942039,
+          "lng": 7.2067435,
+          "display_name": "Norden, Landkreis Aurich, Niedersachsen, 26506, Deutschland",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Norden"
+          ]
+        }
+      ],
+      "location_hints": [
+        "East Norden, California",
+        "Vehicle Accidents, Oregon, United States",
+        "Your Soapbox, Oregon, United States",
+        "Don’t Post In All Caps Or Use Excessive Emojis, Letters Or Characters",
+        "the Conversation Here Is Trains, And Please Remember That It Needs To Come First",
+        "Medical, Domestic, Legal, Etc",
+        "Norden",
+        "California",
+        "Donner Pass Summit (union Pacific's Roseville Sub)",
+        "Donner Pass Summit"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "MyJxqpNHdUM",
+      "title": "🔴Live🔴 Truckee, California / Truckee Railroad Museum Cam (UP'S ROSEVILLE SUB)",
+      "channel_id": "UCYiCCZin0P_evnq3y1TOjzQ",
+      "channel_title": "RRphotographer",
+      "location": {
+        "lat": 39.3279454,
+        "lng": -120.1835765,
+        "city": "Truckee",
+        "region": "California",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Truckee, California"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Truckee, California",
+          "lat": 39.3279454,
+          "lng": -120.1835765,
+          "display_name": "Truckee, Nevada County, California, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Truckee, California"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Truckee, California",
+        "Truckee, California Truckee Railroad Museum (up's Roseville Sub)",
+        "Truckee, California, United States",
+        "Vehicle Accidents, Oregon, United States",
+        "Your Soapbox, Oregon, United States",
+        "Don’t Post In All Caps Or Use Excessive Emojis, Letters Or Characters",
+        "the Conversation Here Is Trains, And Please Remember That It Needs To Come First",
+        "Medical, Domestic, Legal, Etc",
+        "Truckee",
+        "California"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "Hsh-46qLpQE",
+      "title": "Barstow, CA | BNSF Needles Sub MP 744.5 - PTZ (2K) | SouthWest RailCams LIVE",
+      "channel_id": "UCxaKME3e34j3aTESZZ3h7Sg",
+      "channel_title": "SouthWest RailCams",
+      "location": {
+        "lat": 34.8912328,
+        "lng": -116.9988005,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "geu9bc_M-kA",
+      "title": "Jonesborough, Tennessee, USA | LIVE Train Camera (Fixed View – East)",
+      "channel_id": "UCOIkT9bq-1N2BvrsBjhNlag",
+      "channel_title": "Virtual Railfan",
+      "location": {
+        "lat": 36.2944928,
+        "lng": -82.4734089,
+        "city": "Jonesborough",
+        "region": "Tennessee",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Jonesborough, Tennessee, Usa"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Jonesborough, Tennessee, Usa",
+          "lat": 36.2944928,
+          "lng": -82.4734089,
+          "display_name": "Jonesborough, Washington County, East Tennessee, Tennessee, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Jonesborough, Tennessee, Usa"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Jonesborough, Tennessee, Usa",
+        "Usa",
+        "Jonesborough, Tennessee, Usa Train (fixed View",
+        "the Former Southern Railway Mainline Between Lynchburg, Virginia, United States",
+        "Chattanooga, Tennessee, United States",
+        "Chuckey, Tennessee, United States",
+        "Avatars, Oregon, United States",
+        "Race, Oregon, United States",
+        "Busy, Nova Scotia, Canada",
+        "Actual Stream Start Date: May 26, 2018 Railroad Radio Frequencies:"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "rUd9zqpT3l8",
+      "title": "【LIVE】静岡駅ライブカメラ　東海道新幹線・東海道本線　JAPAN Shinkansen LIVE Camera",
+      "channel_id": "UC2nzv_yI8NPXVLwWU_psgxQ",
+      "channel_title": "吉塚ライブカメラ",
+      "location": {
+        "lat": 35.1305736,
+        "lng": 138.7734498,
+        "city": "沼津市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "東海道本線, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "東海道本線, Japan",
+          "lat": 35.1305736,
+          "lng": 138.7734498,
+          "display_name": "東海道本線, 市道01059号線, 一本松, 沼津市, 静岡県, 410-8601, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "東海道本線, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "東海道本線, Japan",
+        "静岡駅ライブカメラ 東海道新幹線・東海道本線 Japan Shinkansen",
+        "静岡駅ライブカメラ 東海道新幹線",
+        "東海道本線 Japan Shinkansen",
+        "吉塚ライブカメラ",
+        "ご視聴ありがとうございます。 jr静岡駅、東海道新幹線、東海道本線のライブ映像です。(2022",
+        "ご視聴ありがとうございます",
+        "東海道新幹線",
+        "東海道本線のライブ映像です",
+        "Bottom-right: For Nagoya. ▼カメラ前の目安通過時刻 (貨物・特急・ドクターイエロー) ※2026"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "rA0L59cz5Xc",
+      "title": "【2027/01/01 金曜日】西武線ライブカメラ　西武池袋線保谷駅付近の踏切からライブ配信  #ライブカメラ",
+      "channel_id": "UCAPMlxH-TQVQNzKgD9V_JEw",
+      "channel_title": "うめたくん",
+      "location": {
+        "lat": 35.7483557,
+        "lng": 139.5676,
+        "level": "gps",
+        "confidence": 1.0,
+        "source": "youtube-recordingDetails",
+        "renderable": true,
+        "evidence": [
+          "YouTube recordingDetails.location"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [],
+      "status": "resolved"
+    },
+    {
+      "video_id": "d-7pWiPpln0",
+      "title": "千葉県 船橋市　東武鉄道野田線　塚田駅ライブカメラ",
+      "channel_id": "UCZu7qqCjI6jxzRt7WNNLK9Q",
+      "channel_title": "千葉県 船橋市　東武鉄道野田線　塚田駅ライブカメラ",
+      "location": {
+        "lat": 35.6945835,
+        "lng": 139.9825387,
+        "city": "船橋市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "船橋市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "船橋市",
+          "lat": 35.6945835,
+          "lng": 139.9825387,
+          "display_name": "船橋市, 千葉県, 273-8501, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "船橋市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "船橋市",
+        "千葉県 船橋市 東武鉄道野田線 塚田駅ライブカメラ",
+        "塚田駅ライブカメラ",
+        "千葉県船橋市",
+        "注意事項",
+        "X.com",
+        "Livecamera24 公式instagram：https:",
+        "公式instagram",
+        "Https",
+        "Www.instagram.com"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "u2V-Yl9_qEw",
+      "title": "【フリー動画】さいたま市鉄道ライブカメラ（JR上野東京ライン・京浜東北線・湘南新宿ライン・東北本線の運行情報）",
+      "channel_id": "UCtf0x3AATj7_5_ZXojdcW7g",
+      "channel_title": "フリー動画集・自由にダウンロードして商用利用可能",
+      "location": {
+        "lat": 35.8616141,
+        "lng": 139.6455666,
+        "city": "さいたま市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "さいたま市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "さいたま市",
+          "lat": 35.8616141,
+          "lng": 139.6455666,
+          "display_name": "さいたま市, 埼玉県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "さいたま市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "さいたま市",
+        "フリー動画",
+        "さいたま市鉄道ライブカメラ（jr上野東京ライン・京浜東北線・湘南新宿ライン・東北本線の運行情報）",
+        "さいたま市鉄道ライブカメラ",
+        "jr上野東京ライン",
+        "湘南新宿ライン",
+        "東北本線の運行情報",
+        "フリー動画 さいたま市鉄道ライブカメラ（jr上野東京ライン・京浜東北線・湘南新宿ライン・東北本線の運行情報）",
+        "フリー動画集・自由にダウンロードして商用利用可能",
+        "フリー動画集"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "B2znwfH6Suk",
+      "title": "千葉県千葉市JR東日本 総武本線 幕張駅 ライブカメラ",
+      "channel_id": "UCHjGy2uY3i7N94Zy-14z6_Q",
+      "channel_title": "千葉県千葉市JR東日本 総武本線 幕張駅 ライブカメラ",
+      "location": {
+        "lat": 35.6070629,
+        "lng": 140.1062653,
+        "city": "千葉市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "千葉県千葉市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "千葉県千葉市",
+          "lat": 35.6070629,
+          "lng": 140.1062653,
+          "display_name": "千葉市, 千葉県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "千葉県千葉市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "千葉県千葉市",
+        "千葉県千葉市jr東日本 総武本線 幕張駅 ライブカメラ",
+        "ライブカメラ",
+        "千葉市",
+        "プライバシー保護について O 撮影された映像は、個人情報保護の観点から、解像度を落として配信しています。",
+        "プライバシー保護について O 撮影された映像は",
+        "個人情報保護の観点から",
+        "解像度を落として配信しています",
+        "注意事項"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "49gLjna0G_4",
+      "title": "【LIVE】東武日光駅前ライブカメラ Tobu NIKKO Station Live Camera",
+      "channel_id": "UCihKyLj79k42fSBvPGRja6Q",
+      "channel_title": "東武日光駅前ライブチャンネルNIKKO Live channel",
+      "location": {
+        "lat": 36.7197576,
+        "lng": 139.698139,
+        "city": "日光市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "栃木県日光市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "栃木県日光市",
+          "lat": 36.7197576,
+          "lng": 139.698139,
+          "display_name": "日光市, 栃木県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "栃木県日光市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "東武日光駅前ライブカメラ Tobu Nikko Station",
+        "東武日光駅前ライブチャンネルnikko Channel",
+        "栃木県日光市",
+        "#ライブカメラ #日光 #駅前",
+        "ライブカメラ",
+        "土産処とうこう",
+        "食事処あずま",
+        "日光ライブカメラ 東武日光駅前カメラ 日光駅前ロータリー Tobu Nikko Station Stream",
+        "日光ライブカメラ 東武日光駅前カメラ 日光駅前ロータリー Tobu Nikko Station",
+        "Channel"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "qevrZVFlBxw",
+      "title": "LIVE DRAW KENTUCKY | HONGKONG EVE | Railcam: Ashland, VA USA | Virtual Railfan | SYDNEY EVE | BRUNEI",
+      "channel_id": "UC3Cv41RZuaYenIhQFiP41mw",
+      "channel_title": "LIVE DRAW HARIAN 1",
+      "location": {
+        "lat": 37.7594012,
+        "lng": -77.4806603,
+        "city": "Ashland",
+        "region": "Virginia",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Ashland, Virginia, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Ashland, Virginia, United States",
+          "lat": 37.7594012,
+          "lng": -77.4806603,
+          "display_name": "Ashland, Hanover County, Virginia, 23005, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Ashland, Virginia, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Ashland, Virginia, United States",
+        "Railcam: Ashland, Va Usa",
+        "Usa",
+        "Draw, China",
+        "Draw, Japan",
+        "Draw, Taiwan",
+        "Draw, Thailand",
+        "Draw Kentucky",
+        "Hongkong Eve",
+        "Railcam"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "U1QaYu9f2zE",
+      "title": "East Dubuque Live Railcam - East Dubuque, IL  #SteelHighway",
+      "channel_id": "UCJId-kbfsO5K4kU9cKE_TqA",
+      "channel_title": "Steel Highway Railcams",
+      "location": {
+        "lat": 42.4922253,
+        "lng": -90.6429054,
+        "city": "East Dubuque",
+        "region": "Illinois",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Dubuque, Illinois, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Dubuque, Illinois, United States",
+          "lat": 42.4922253,
+          "lng": -90.6429054,
+          "display_name": "East Dubuque, Dunleith Township, Jo Daviess County, Illinois, 61025, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Dubuque, Illinois, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Dubuque, Illinois, United States",
+        "East Dubuque Railcam - East Dubuque, Il #steelhighway",
+        "East Dubuque, Il #steelhighway",
+        "161.370 Mhz, Aar 72",
+        "161.190 Mhz, Aar 66",
+        "161.100 Mhz, Aar 54",
+        "Dubuque Railcam",
+        "Dubuque",
+        "Steelhighway",
+        "East Dubuque Railcam"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "KPb3tns2G5Y",
+      "title": "TREM AO VIVO  BARRA FUNDA SÃO PAULO BRASIL",
+      "channel_id": "UC2LL1Rrh9mXbaII5mT-nN0g",
+      "channel_title": "TRAIN CAM  BRASIL",
+      "location": {
+        "lat": -23.5254616,
+        "lng": -46.6675134,
+        "city": "São Paulo",
+        "region": "São Paulo",
+        "country": "BR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Barra Funda São Paulo, Brazil"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Barra Funda São Paulo, Brazil",
+          "lat": -23.5254616,
+          "lng": -46.6675134,
+          "display_name": "Palmeiras-Barra Funda, Rua Jornalista Aloysio Biondi, Barra Funda, São Paulo, Região Sudeste, 01140-070, Brasil",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Barra Funda São Paulo, Brazil"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Barra Funda São Paulo, Brazil",
+        "Trem Barra Funda São Paulo Brasil",
+        "Train Brasil",
+        "Brasil",
+        "História da Barra Funda Confunde, Sergipe, Brazil",
+        "Região Consolidou, Sergipe, Brazil",
+        "O Espaço Destina, Sergipe, Brazil",
+        "Inscreva, Sergipe, Brazil",
+        "da Qual O, Brazil",
+        "Rumo Malha Paulista Inscreva, Sergipe, Brazil"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "KNV-BrdCscI",
+      "title": "🎁🅻🅸🆅🅴🎁New Year Around Europe 🇪🇺✨🎉 Fireworks🎊 Snowy Cities❄️🥂 2027 Webcam Tour🌍🎄🥳",
+      "channel_id": "UCshAvRBdyJDbYhAVsqi_v8w",
+      "channel_title": "Cam Nomad",
+      "location": {
+        "lat": 48.462573,
+        "lng": 1.7778493,
+        "city": "Auneau-Bleury-Saint-Symphorien",
+        "region": "Centre-Val de Loire",
+        "country": "FR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Tour"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Tour",
+          "lat": 48.462573,
+          "lng": 1.7778493,
+          "display_name": "Tour, Chemin du Parc du Chateau, Auneau, Auneau-Bleury-Saint-Symphorien, Chartres, Eure-et-Loir, Centre-Val de Loire, France métropolitaine, 28700, France",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Tour"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Relaxing, Oregon, United States",
+        "Simple Yet Unique, Tocantins, Brazil",
+        "the Misty Uk Seashores",
+        "🅻🅸🆅🅴 New Year Around Europe 🇺 Fireworks Snowy Cities 2027 Tour",
+        "New Year Around Europe",
+        "Fireworks Snowy Cities",
+        "Tour",
+        "Nomad",
+        "Sparkling City",
+        "Magnificent City"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "7myO4oMvAgQ",
+      "title": "삼청동, 삼청동 라이브, 서울 라이브, 갤러리 더 스페이스중학, Samcheong-dong, Seoul, Republic of Korea, Live Cam, 4k, 24/7",
+      "channel_id": "UCNAN4qkMZRLWJbdZsFqnQow",
+      "channel_title": "갤러리 더 스페이스중학",
+      "location": {
+        "lat": 37.5666791,
+        "lng": 126.9782914,
+        "city": "서울특별시",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Seoul, South Korea"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Seoul, South Korea",
+          "lat": 37.5666791,
+          "lng": 126.9782914,
+          "display_name": "서울특별시, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Seoul, South Korea"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Seoul, South Korea",
+        "삼청동",
+        "라이브",
+        "갤러리",
+        "스페이스중학",
+        "삼청동, 삼청동 라이브, 서울 라이브, 갤러리 더 스페이스중학, samcheong-dong, seoul, republic of korea",
+        "갤러리 더 스페이스중학",
+        "대한민국",
+        "갤러리더스페이스",
+        "삼청동라이브"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "4r5HcxX8cns",
+      "title": "🔴[LIVE] 2027 새해 첫 해돋이 실시간 생중계 | 독도·울릉도·간절곶·호미곶·태백산·설악산 | 광주MBC",
+      "channel_id": "UCRvrYUbatHPDc-snY-jCG0A",
+      "channel_title": "광주MBC",
+      "location": {
+        "lat": 37.1679145,
+        "lng": 126.6269812,
+        "city": "화성시",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "해돋이"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "해돋이",
+          "lat": 37.1679145,
+          "lng": 126.6269812,
+          "display_name": "해돋이, 90, 해안길, 만세구, 화성시, 경기도, 18553, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "해돋이"
+          ]
+        }
+      ],
+      "location_hints": [
+        "해돋이",
+        "생중계",
+        "울릉도",
+        "간절곶",
+        "호미곶",
+        "태백산",
+        "설악산",
+        "2027 새해 첫 해돋이 실시간 생중계",
+        "새해 첫 해돋이 실시간 생중계",
+        "독도·울릉도·간절곶·호미곶·태백산·설악산"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "2_MiA813ZKM",
+      "title": "🔴[LIVE] 2027 새해 첫 해돋이 실시간 생중계 | 독도·울릉도·간절곶·호미곶·태백산·설악산 | 광주MBC",
+      "channel_id": "UCr0LBUePUC5XnejgV4JmboA",
+      "channel_title": "광주MBC뉴스",
+      "location": {
+        "lat": 37.1679145,
+        "lng": 126.6269812,
+        "city": "화성시",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "해돋이"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "해돋이",
+          "lat": 37.1679145,
+          "lng": 126.6269812,
+          "display_name": "해돋이, 90, 해안길, 만세구, 화성시, 경기도, 18553, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "해돋이"
+          ]
+        }
+      ],
+      "location_hints": [
+        "해돋이",
+        "생중계",
+        "울릉도",
+        "간절곶",
+        "호미곶",
+        "태백산",
+        "설악산",
+        "2027 새해 첫 해돋이 실시간 생중계",
+        "새해 첫 해돋이 실시간 생중계",
+        "독도·울릉도·간절곶·호미곶·태백산·설악산"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "tsvzVbMVsRA",
+      "title": "The Best Camera Phone of 2026",
+      "channel_id": "UCu4CgqXB6NtWvpXPUbp_KJQ",
+      "channel_title": "ProductNation",
+      "location": {
+        "lat": 35.5415051,
+        "lng": 139.6408943,
+        "city": "横浜市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Ytc"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Ytc",
+          "lat": 35.5415051,
+          "lng": 139.6408943,
+          "display_name": "Apple YTC (Yokohama Technology Center), 13, 港北区, 横浜市, 神奈川県, 223-0052, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Ytc"
+          ]
+        }
+      ],
+      "location_hints": [
+        "the Best Phone of 2026",
+        "the Best Phone of",
+        "Productnation",
+        "Pocket Cinematic",
+        "the Comments",
+        "Creator.productnation.co",
+        "Ytc",
+        "S.shopee.com.my",
+        "Prefer Shopee? Get the Pocket Cinematic Pack On Our Shopee Shop: Https:",
+        "Prefer Shopee"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "T-ft5ee1Mxk",
+      "title": "रात में मत देखना ये डरावना भूतिया वीडियो | REAL GHOST Caught on CCTV Camera",
+      "channel_id": "UCHa1_v_jRPdJFdU9tmOwxDA",
+      "channel_title": "Gaurav katare Extra",
+      "location": {
+        "lat": 43.8431722,
+        "lng": -70.896325,
+        "city": "Porter",
+        "region": "Maine",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "About, Maine, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "About, Maine, United States",
+          "lat": 43.8431722,
+          "lng": -70.896325,
+          "display_name": "Walk About Lane, Porter, Oxford County, Maine, 04068, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "About, Maine, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "About, Maine, United States",
+        "रात में मत देखना ये डरावना भूतिया वीडियो",
+        "त म",
+        "मत द",
+        "Real Ghost Caught On",
+        "Real Ghost Caught",
+        "Gaurav Katare Extra",
+        "Extra",
+        "the",
+        "Youtu.be"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "EemmbsXyE1I",
+      "title": "People Who Glitched Out of Reality Caught on Camera",
+      "channel_id": "UCADFQFp-AspAnZDxIgtUyCA",
+      "channel_title": "Weird or Wild",
+      "location": {
+        "lat": 22.1846532,
+        "lng": 99.9884761,
+        "city": null,
+        "region": "云南省",
+        "country": "CN",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "the Forests of, China"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "the Forests of, China",
+          "lat": 22.1846532,
+          "lng": 99.9884761,
+          "display_name": "景迈山古茶林, 惠民镇, 澜沧拉祜族自治县, 普洱市, 云南省, 中国",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "the Forests of, China"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Walk Through Solid Objects, Oregon, United States",
+        "the Forests of, China",
+        "━━━━━━━━━◂◂◂ Like , Share And Subscribe Https:",
+        "People Who Glitched Out of Reality Caught On",
+        "People Who Glitched Out of Reality Caught",
+        "Weird Or Wild",
+        "Wild",
+        "Weird",
+        "the Streets of Texas",
+        "Place"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "qtygS0ILup4",
+      "title": "부엌 대신 음악으로 채운 공간에서 / 신나는 트로트, 편하게 듣는 음악",
+      "channel_id": "UCxGUZXsalwTDkkcYl0ysCxA",
+      "channel_title": "그날의 조각",
+      "location": {
+        "lat": 37.2020523,
+        "lng": 127.0448276,
+        "city": "화성시",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "신나는"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "신나는",
+          "lat": 37.2020523,
+          "lng": 127.0448276,
+          "display_name": "신나는 교회, 병점중앙로, 진안동, 병점구, 화성시, 경기도, 18418, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "신나는"
+          ]
+        }
+      ],
+      "location_hints": [
+        "음악으로",
+        "공간에서",
+        "신나는",
+        "트로트",
+        "편하게",
+        "부엌 대신 음악으로 채운 공간에서",
+        "신나는 트로트, 편하게 듣는 음악",
+        "신나는 트로트",
+        "편하게 듣는 음악",
+        "부엌 대신 음악으로 채운 공간에서 신나는 트로트, 편하게 듣는 음악"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "9r9ezaIV84o",
+      "title": "🏛 『낡은 라디오와 찻잔 곁에서』 7080 포크송 모음집 · LIVE",
+      "channel_id": "UCXaazfN4VjL_vXoHPoGOgXw",
+      "channel_title": "태초의 문명",
+      "location": {
+        "lat": 36.0388961,
+        "lng": 126.691536,
+        "city": "옥남리",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "태초의"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "태초의",
+          "lat": 36.0388961,
+          "lng": 126.691536,
+          "display_name": "태초의 울림, 장항산단로, 옥남리, 서천군, 충청남도, 33658, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "태초의"
+          ]
+        }
+      ],
+      "location_hints": [
+        "라디오와",
+        "곁에서",
+        "포크송",
+        "모음집",
+        "『낡은 라디오와 찻잔 곁에서』 7080 포크송 모음집 ·",
+        "낡은 라디오와 찻잔 곁에서",
+        "포크송 모음집",
+        "태초의 문명",
+        "태초의",
+        "함께할"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "dA0R00HYNlY",
+      "title": "Carson City Live Webcam",
+      "channel_id": "UCa64_XYisp7cgRrHwkKSi5w",
+      "channel_title": "Carson City Live Webcam",
+      "location": {
+        "lat": 39.1663259,
+        "lng": -119.7670374,
+        "city": "Carson City",
+        "region": "Nevada",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Carson City"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Carson City",
+          "lat": 39.1663259,
+          "lng": -119.7670374,
+          "display_name": "Carson City, Nevada, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Carson City"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Carson City",
+        "City",
+        "Views of Carson City",
+        "Mountain Vistas",
+        "Carsoncitycam.com For More Views And Timelapse Features",
+        "Carsoncitycam.com",
+        "More Views",
+        "Timelapse Features"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "qdDuqfzEhjQ",
+      "title": "Movenpick Hotel Livestream Panoramic Rooftop View - IJ-Haven Javakade",
+      "channel_id": "UCfpv2BakpGfg3ChqRy7xQIQ",
+      "channel_title": "Mövenpick Hotel Amsterdam City Centre",
+      "location": {
+        "lat": 47.5490251,
+        "lng": 1.7324062,
+        "city": null,
+        "region": "Centre-Val de Loire",
+        "country": "FR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Centre"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Centre",
+          "lat": 47.5490251,
+          "lng": 1.7324062,
+          "display_name": "Centre-Val de Loire, France métropolitaine, France",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Centre"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Movenpick Hotel Livestream Panoramic Rooftop View - Ij-haven Javakade",
+        "Movenpick Hotel Livestream Panoramic Rooftop View",
+        "Ij-haven Javakade",
+        "Mövenpick Hotel Amsterdam City Centre",
+        "Centre",
+        "Mövenpick Hotel Amsterdam City",
+        "Mövenpick Hotel Amsterdam City Center",
+        "Amsterdam",
+        "Www.youtube.com"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "ktuFJcivxqM",
+      "title": "石垣島７３０交差点ＬＩＶＥカメラ",
+      "channel_id": "UCQJE3qm7Sjc5-JXAYjAfkrw",
+      "channel_title": "石垣島ライブカメラ -ishigaki island-",
+      "location": {
+        "lat": 26.5707754,
+        "lng": 128.0255901,
+        "city": null,
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Okinawa, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Okinawa, Japan",
+          "lat": 26.5707754,
+          "lng": 128.0255901,
+          "display_name": "沖縄県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Okinawa, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "石垣島７３０交差点ｌｉｖｅカメラ",
+        "石垣島ライブカメラ -ishigaki Island",
+        "石垣島ライブカメラ",
+        "Okinawa, Japan",
+        "石垣市",
+        "お礼とご案内",
+        "3y9iqcl ドーム型カメラ Https:",
+        "ドーム型カメラ Https",
+        "3fvuwcw ゼリ男チャンネル Https:",
+        "ゼリ男チャンネル Https"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "zuxPv2LLzc4",
+      "title": "青森県青森市栄町交差点ライブカメラ",
+      "channel_id": "UCDtWe4uXpraQRcI9zf7a4lw",
+      "channel_title": "青森県青森市栄町交差点ライブカメラ",
+      "location": {
+        "lat": 40.8222833,
+        "lng": 140.7472027,
+        "city": "青森市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "青森県青森市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "青森県青森市",
+          "lat": 40.8222833,
+          "lng": 140.7472027,
+          "display_name": "青森市, 青森県, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "青森県青森市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "青森県青森市",
+        "青森県青森市栄町交差点ライブカメラ",
+        "青森市",
+        "ライブカメラ映像について",
+        "このカメラで見られるもの",
+        "・栄町周辺の街並みと、行き交う車や人の様子 ・晴れ、雨、雪など、時間帯や天候による街の変化 ・昼から夜へと移りかわる、北国の街の表情",
+        "栄町周辺の街並みと",
+        "行き交う車や人の様子",
+        "雪など",
+        "時間帯や天候による街の変化"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "9jGQNt_nhwk",
+      "title": "熱海駅前交差点ライブカメラ",
+      "channel_id": "UCmSLlWU4A_JEgGwXHF8qjNQ",
+      "channel_title": "熱海市道路状況公式チャンネル",
+      "location": {
+        "lat": 35.096471,
+        "lng": 139.0717866,
+        "city": "熱海市",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "熱海市"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "熱海市",
+          "lat": 35.096471,
+          "lng": 139.0717866,
+          "display_name": "熱海市, 静岡県, 413-0000, 日本",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "熱海市"
+          ]
+        }
+      ],
+      "location_hints": [
+        "熱海駅前交差点ライブカメラ",
+        "熱海市",
+        "熱海市道路状況公式チャンネル",
+        "熱海市公式の道路ライブカメラ配信のための専用チャンネルです。 熱海駅及びその周辺地域の慢性的な渋滞状況の解消を目的とし、渋滞状況の配信を行っております。 問い合わせ先：熱海市観光経済課 tel：0557-86-6195（受付時間：平日8:30～ ）"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "GEZkqL4ltJg",
+      "title": "Moosehead Lake at Rockwood, Maine - The Birches Resort,  CAM 2",
+      "channel_id": "UC8gbWbcNNyb5-NIXvFklkOA",
+      "channel_title": "Boston and Maine Live",
+      "location": {
+        "lat": 49.9554872,
+        "lng": -6.3513877,
+        "city": "New Grimsby",
+        "region": "England",
+        "country": "GB",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Watch New, United Kingdom"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Watch New, United Kingdom",
+          "lat": 49.9554872,
+          "lng": -6.3513877,
+          "display_name": "Watch Hill, New Grimsby, Isles of Scilly, England, TR23 0PR, United Kingdom",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Watch New, United Kingdom"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Moosehead Lake At Rockwood, Maine - the Birches Resort, 2",
+        "Moosehead Lake At Rockwood, Maine",
+        "the Birches Resort, 2",
+        "Watch New, United Kingdom",
+        "New, United Kingdom",
+        "New England Showing",
+        "Rockwood",
+        "Moosehead Lake",
+        "Maine",
+        "the Birches Resort"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "Xk0dK19XnUw",
+      "title": "움직이면 안돼, 이러다 다죽어",
+      "channel_id": "UCjKhDjxT8y97tpNYs1Z0RfQ",
+      "channel_title": "Aioneer",
+      "location": {
+        "lat": 35.8430585,
+        "lng": 129.2036549,
+        "city": "경주시",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "무궁화"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "무궁화",
+          "lat": 35.8430585,
+          "lng": 129.2036549,
+          "display_name": "무궁화, 노서동, 성건동, 경주시, 경상북도, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "무궁화"
+          ]
+        }
+      ],
+      "location_hints": [
+        "움직이면",
+        "이러다",
+        "다죽어",
+        "움직이면 안돼, 이러다 다죽어",
+        "움직이면 안돼",
+        "이러다 다죽어",
+        "브라우저",
+        "무궁화",
+        "피었습니다",
+        "설원부터"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "DPQux-WS2xk",
+      "title": "Live : Quadrantids Meteor Shower 2027",
+      "channel_id": "UCOnTOa_d-TFci-MefzmanQg",
+      "channel_title": "Secrets of Space",
+      "location": {
+        "lat": 1.358069,
+        "lng": 172.9302117,
+        "city": "Betio",
+        "region": "Gilbert Islands",
+        "country": "KI",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Space"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Space",
+          "lat": 1.358069,
+          "lng": 172.9302117,
+          "display_name": "Space, Betio, Gilbert Islands, Kiribati",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Space"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Join, Maine, United States",
+        ": Quadrantids Meteor Shower 2027",
+        "Quadrantids Meteor Shower",
+        "Secrets of Space",
+        "Space",
+        "Reporting",
+        "December",
+        "Favor of Fair Use",
+        "Bit.ly",
+        "3yclhpp #space #nightsky Secrets of Space On the Web: Youtube Handle : Https:"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "SmUICViLzS0",
+      "title": "🔴Escape to the Stars ✨ 24/7 Peaceful Space Music for Sleep",
+      "channel_id": "UCSFB7Xy5Fa1pVVKP_CajIrw",
+      "channel_title": "Space Relax Music Channel",
+      "location": {
+        "lat": 44.0606286,
+        "lng": -123.052853,
+        "city": "Eugene",
+        "region": "Oregon",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Sleep, Oregon, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Sleep, Oregon, United States",
+          "lat": 44.0606286,
+          "lng": -123.052853,
+          "display_name": "Chase Commons Safe Sleep Site, Eugene, Lane County, Oregon, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Sleep, Oregon, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Practicing Yoga, Oregon, United States",
+        "Follow, Maine, United States",
+        "Sleep, Oregon, United States",
+        "Escape To the Stars 24",
+        "Escape",
+        "the Stars",
+        "7 Peaceful Space Music For Sleep",
+        "Space Music",
+        "Sleep",
+        "Space Relax Music Channel"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "UWPMRiLxtK0",
+      "title": "Учёные ЦЕРH объявили! СЕНСАЦИОННЫЕ РЕАЛЬНЫЕ видео МАРСА, следы жизни, как течёт время в космосе",
+      "channel_id": "UCfaSK6K7hB3rAH7MLh8o6pw",
+      "channel_title": "Hubble",
+      "location": {
+        "lat": 37.5970235,
+        "lng": -84.6546653,
+        "city": null,
+        "region": "Kentucky",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Hubble"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Hubble",
+          "lat": 37.5970235,
+          "lng": -84.6546653,
+          "display_name": "Hubble, Lincoln County, Kentucky, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Hubble"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Hubble",
+        "#космос #астрономия #вселенная",
+        "Космос",
+        "Астрономия",
+        "Вселенная",
+        "Hubble - Это Интересные И Захватывающие Факты. Savtuk@gmail.com",
+        "Это Интересные И Захватывающие Факты",
+        "Savtuk",
+        "Gmail.com",
+        "Это Интересные И Захватывающие Факты. Savtuk@gmail.com"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "vrecm46NlXc",
+      "title": "한국, 우주 독립 선언! '세계 5위권 우주 강국' 목표｜한국 로켓의 '대반전' [반복재생] / YTN 사이언스",
+      "channel_id": "UCZdBJIbJz0P9xyFipgOj1fA",
+      "channel_title": "YTN 사이언스",
+      "location": {
+        "lat": 36.4048698,
+        "lng": 127.3906256,
+        "city": "대전광역시",
+        "region": null,
+        "country": "KR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "사이언스"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "사이언스",
+          "lat": 36.4048698,
+          "lng": 127.3906256,
+          "display_name": "사이언스 대덕 CC, 유성대로1596번길, 전민동, 유성구, 대전광역시, 34054, 대한민국",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "사이언스"
+          ]
+        }
+      ],
+      "location_hints": [
+        "로켓의",
+        "대반전",
+        "반복재생",
+        "사이언스",
+        "한국, 우주 독립 선언! '세계 5위권 우주 강국' 목표｜한국 로켓의 '대반전'",
+        "우주 독립 선언",
+        "우주 강국",
+        "한국 로켓의",
+        "Ytn 사이언스",
+        "한국, 우주 독립 선언! '세계 5위권 우주 강국' 목표｜한국 로켓의 '대반전' 반복재생 ytn 사이언스"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "s3YMRCk0Ipw",
+      "title": "Тайны Вселенной, которым нет объяснения",
+      "channel_id": "UCs_eau7gxdmV5Y8_W-4Bo-w",
+      "channel_title": "Астронавигатор",
+      "location": {
+        "lat": 56.315545,
+        "lng": 43.9956273,
+        "city": "Нижний Новгород",
+        "region": "Нижегородская область",
+        "country": "RU",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Тайны Вселенной"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Тайны Вселенной",
+          "lat": 56.315545,
+          "lng": 43.9956273,
+          "display_name": "Тайны Вселенной, улица Звездинка, Нижегородский район, Нижний Новгород, городской округ Нижний Новгород, Нижегородская область, Приволжский федеральный округ, 603000, Россия",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Тайны Вселенной"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Тайны Вселенной, Которым Нет Объяснения",
+        "Тайны Вселенной",
+        "Которым Нет Объяснения",
+        "Астронавигатор"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "qSfZqjLQeM0",
+      "title": "LIVE Sloth Playground Cam - Costa Rica - Toucan Rescue Ranch | explore.org",
+      "channel_id": "UCUK_FVvLqWdWFFjaqGkQYuA",
+      "channel_title": "Explore Sloth and Macaws: Rainforest Wildlife",
+      "location": {
+        "lat": 10.2735633,
+        "lng": -84.0739102,
+        "city": null,
+        "region": null,
+        "country": "CR",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Costa Rica"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Costa Rica",
+          "lat": 10.2735633,
+          "lng": -84.0739102,
+          "display_name": "Costa Rica",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Costa Rica"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Sloth Playground - Costa Rica - Toucan Rescue Ranch",
+        "Sloth Playground",
+        "Costa Rica",
+        "Toucan Rescue Ranch",
+        "Explore.org",
+        "Org",
+        "Toucan Rescue Ranch Explore.org",
+        "Explore Sloth And Macaws: Rainforest Wildlife",
+        "Wildlife",
+        "Sloth"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "MKVagiqhwXs",
+      "title": "🔴 Live Cams - Lanzarote und Teneriffa – Atlantic Serenity – Canary Islands Chill Sessions",
+      "channel_id": "UCcFeFPtIKj8hUR3LzaPwCFw",
+      "channel_title": "tuxrunner",
+      "location": {
+        "lat": 29.0397081,
+        "lng": -13.6362916,
+        "city": null,
+        "region": "Canarias",
+        "country": "ES",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Lanzarote"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Lanzarote",
+          "lat": 29.0397081,
+          "lng": -13.6362916,
+          "display_name": "Lanzarote, Las Palmas, Canarias, España",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Lanzarote"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Missing Island Life, Oregon, United States",
+        "Showcasing the Best of, Spain",
+        "Lanzarote Und Teneriffa – Atlantic Serenity – Canary Islands Chill Sessions",
+        "Lanzarote",
+        "Teneriffa",
+        "Atlantic Serenity",
+        "Canary Islands",
+        "Sessions",
+        "Lanzarote Und Teneriffa",
+        "Canary Islands Chill Sessions"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "BLV4wJBPsqo",
+      "title": "🔴 Panama City Beach Live Cam 24/7 | Florida Pier, Beach & Marina Multi-Cam",
+      "channel_id": "UC7JTuFvHN4S8cYoTeiQMxzQ",
+      "channel_title": "PCBtuber",
+      "location": {
+        "lat": 37.7353185,
+        "lng": -121.4260049,
+        "city": "Tracy",
+        "region": "California",
+        "country": "US",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "God Bless, United States"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "God Bless, United States",
+          "lat": 37.7353185,
+          "lng": -121.4260049,
+          "display_name": "God Bless America, North Central Avenue, Tracy, San Joaquin County, California, 95376, United States",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "God Bless, United States"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Florida Pier, Beach & Marina Multi",
+        "Panama City Beach Florida Pier, Beach & Marina Multi",
+        "Over the Gulf of, United States",
+        "God Bless, United States",
+        "View Courtesy of Gulf Crest Condominiums, Https:",
+        "View Courtesy of Wonderworks, Https:",
+        "View Courtesy of Calypso Towers, Https:",
+        "View Courtesy of Runaway Island, Https:",
+        "View Courtesy of Sharky's, Https:",
+        "View Courtesy of Pineapple Willy's, Https:"
+      ],
+      "status": "resolved"
+    },
+    {
+      "video_id": "yz9H8ojdm6Q",
+      "title": "Sidmouth Beach (UK) Live Webcam @ Bedford Hotel & Pea Green Boat Cafe",
+      "channel_id": "UCG-Icsd_kbKnt9QraydFQPQ",
+      "channel_title": "Beach Life Cams",
+      "location": {
+        "lat": 50.6740184,
+        "lng": -3.2549313,
+        "city": "East Devon",
+        "region": "England",
+        "country": "GB",
+        "level": "place",
+        "confidence": 0.8,
+        "source": "place-hint-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Sidmouth Beach"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Sidmouth Beach",
+          "lat": 50.6740184,
+          "lng": -3.2549313,
+          "display_name": "Jacobs Ladder Beach, Western Town, Sidmouth, East Devon, Devon, Devon and Torbay, England, United Kingdom",
+          "source": "place-hint-geocoder",
+          "evidence": [
+            "Sidmouth Beach"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Sidmouth Beach (uk) @ Bedford Hotel & Pea Green Boat Cafe",
+        "7, If You Enjoy the View Then Please Subscribe",
+        "Sidmouth Beach",
+        "Bedford Hotel",
+        "Pea Green Boat Cafe",
+        "Beach Life",
+        "Life",
+        "Devon",
+        "One of Their Balcony Sea View Rooms",
+        "Www.youtube.com"
+      ],
       "status": "resolved"
     },
     {
@@ -307470,58 +308602,6 @@
         "confidence": 0.9,
         "geocode_query": "Bandar Puteri, Puchong, Malaysia",
         "country": "MY"
-      }
-    },
-    {
-      "video_id": "GeQVAs9N490",
-      "title": "Live Webcam Playas de Albufeira 🏖️ Hotel Sol e Mar ☀️ Albufeira ☀️ Algarve ☀️ Portugal 🌎 🅻🅸🆅🅴",
-      "channel_id": "UC7ekPkSzne_PsGbRJP0nkeg",
-      "channel_title": "WEBCAMS ONLINE",
-      "location": {
-        "lat": 37.0869319,
-        "lng": -8.2525899,
-        "city": "Albufeira",
-        "region": null,
-        "country": "PT",
-        "level": "place",
-        "confidence": 0.85,
-        "source": "gemini-geocoder",
-        "renderable": true,
-        "evidence": [
-          "Hotel Sol e Mar, Albufeira, Portugal"
-        ]
-      },
-      "location_candidates": [
-        {
-          "query": "Hotel Sol e Mar, Albufeira, Portugal",
-          "lat": 37.0869319,
-          "lng": -8.2525899,
-          "display_name": "Sol e Mar, Tunel, Bairro dos Pescadores, Albufeira e Olhos de Água, Albufeira, Faro, 8200-146, Portugal",
-          "source": "gemini-geocoder",
-          "evidence": [
-            "Hotel Sol e Mar, Albufeira, Portugal"
-          ]
-        }
-      ],
-      "location_hints": [
-        "Hotel Sol E Mar Albufeira Algarve, Portugal",
-        "Playas de Albufeira Hotel Sol E Mar Albufeira Algarve Portugal 🅻🅸🆅🅴",
-        "Albufeira Algarve Portugal",
-        "Albufeira Hotel Sol E Mar Albufeira",
-        "Playas de Albufeira Hotel Sol E Mar",
-        "Online",
-        "Nuestra Admirada Tierra",
-        "Estas Emisiones",
-        "Tiempo Real Abrimos Un Espacio",
-        "el Que Poder Disfrutar de Nuestros Paisajes"
-      ],
-      "status": "resolved",
-      "ai": {
-        "video_id": "GeQVAs9N490",
-        "resolvable": true,
-        "confidence": 0.9,
-        "geocode_query": "Hotel Sol e Mar, Albufeira, Portugal",
-        "country": "PT"
       }
     },
     {
@@ -311352,7 +312432,7 @@
         "このカメラ",
         "お休み中",
         "パノラマカメラ",
-        "1lu8... ※時々再起動するのでアドレスが変わることがあります。 チャンネルページは固定ですのでご利用ください。 Https:"
+        "Cam4 広島街道踏切ズームアップ"
       ],
       "status": "resolved",
       "ai": {
@@ -315916,14 +316996,14 @@
       }
     },
     {
-      "video_id": "qV2vtF3mkjc",
-      "title": "八幡平リゾート　パノラマスキー場ライブカメラ",
-      "channel_id": "UCIJILlnhQs_OpQeT2VK910A",
-      "channel_title": "八幡平リゾートlive用",
+      "video_id": "mTL48pYmJJM",
+      "title": "【LIVE】#福岡空港の今の様子　FBS福岡放送　#ライブカメラ #ライブ配信 #空港",
+      "channel_id": "UC3X-tn7gpipCqOdYWCmdyJQ",
+      "channel_title": "FBS福岡放送ニュース",
       "location": {
-        "lat": 39.9564706,
-        "lng": 141.0709451,
-        "city": "八幡平市",
+        "lat": 33.586802,
+        "lng": 130.4473939,
+        "city": "福岡市",
         "region": null,
         "country": "JP",
         "level": "place",
@@ -315931,33 +317011,236 @@
         "source": "gemini-geocoder",
         "renderable": true,
         "evidence": [
-          "Hachimantai, Iwate, Japan"
+          "Fukuoka Airport, Fukuoka, Japan"
         ]
       },
       "location_candidates": [
         {
-          "query": "Hachimantai, Iwate, Japan",
-          "lat": 39.9564706,
-          "lng": 141.0709451,
-          "display_name": "八幡平市, 岩手県, 028-7397, 日本",
+          "query": "Fukuoka Airport, Fukuoka, Japan",
+          "lat": 33.586802,
+          "lng": 130.4473939,
+          "display_name": "福岡空港, 水城下臼井線, 大井一丁目, 下臼井, 博多区, 福岡市, 福岡県, 811-2304, 日本",
           "source": "gemini-geocoder",
           "evidence": [
-            "Hachimantai, Iwate, Japan"
+            "Fukuoka Airport, Fukuoka, Japan"
           ]
         }
       ],
       "location_hints": [
-        "八幡平リゾート パノラマスキー場ライブカメラ",
-        "八幡平リゾートlive用",
-        "八幡平リゾートパノラマスキー場から岩手山を映しています。",
-        "八幡平リゾートパノラマスキー場から岩手山を映しています"
+        "#福岡空港の今の様子 fbs福岡放送 #ライブカメラ #ライブ配信 #空港",
+        "福岡空港の今の様子 fbs福岡放送",
+        "ライブカメラ",
+        "ライブ配信",
+        "fbs福岡放送ニュース",
+        "最新ニュース配信中",
+        "fbs福岡放送ニュース Https:",
+        "fbs福岡放送ニュース Https",
+        "Fbs ◇fbs福岡放送ニュースsns x（旧twitter）https:",
+        "fbs福岡放送ニュースsns X"
       ],
       "status": "resolved",
       "ai": {
-        "video_id": "qV2vtF3mkjc",
+        "video_id": "mTL48pYmJJM",
         "resolvable": true,
         "confidence": 0.7,
-        "geocode_query": "Hachimantai, Iwate, Japan",
+        "geocode_query": "Fukuoka Airport, Fukuoka, Japan",
+        "country": "JP"
+      }
+    },
+    {
+      "video_id": "qu6F1O3xN18",
+      "title": "羽田空港 ライブ 24時間 生中継｜離着陸をリアルタイム3Dで全滑走路表示 A/B/C/D滑走路 Haneda Airport Live",
+      "channel_id": "UCm9WXAbkLoFmbsGEKJpGP9A",
+      "channel_title": "Airports Live",
+      "location": {
+        "lat": 35.5456924,
+        "lng": 139.7760994,
+        "city": "東京都",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.7,
+        "source": "gemini-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Haneda Airport, Tokyo, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Haneda Airport, Tokyo, Japan",
+          "lat": 35.5456924,
+          "lng": 139.7760994,
+          "display_name": "東京国際空港, 東京都, 144-0041, 日本",
+          "source": "gemini-geocoder",
+          "evidence": [
+            "Haneda Airport, Tokyo, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "羽田空港 ライブ 24時間 生中継｜離着陸をリアルタイム3dで全滑走路表示 A",
+        "羽田空港 ライブ",
+        "羽田空港 ライブ 24時間 生中継｜離着陸をリアルタイム3dで全滑走路表示 a b c d滑走路 haneda airport",
+        "All Four Runways, Indiana, United States",
+        "羽田空港の離着陸を24時間リアルタイムで生中継。ads-bデータをもとに、a",
+        "ads-bデータをもとに",
+        "d全滑走路の飛行機を3dでリアルタイムに再現しています。 ライブカメラ映像（第1・第2・第3ターミナル、滑走路俯瞰）と一緒に見るなら → Https:",
+        "ライブカメラ映像",
+        "と一緒に見るなら",
+        "▶ この配信で見えるもの ・羽田空港を発着する全便の位置・高度・便名を3dでリアルタイム表示 ・いま使っている滑走路（a"
+      ],
+      "status": "resolved",
+      "ai": {
+        "video_id": "qu6F1O3xN18",
+        "resolvable": true,
+        "confidence": 0.7,
+        "geocode_query": "Haneda Airport, Tokyo, Japan",
+        "country": "JP"
+      }
+    },
+    {
+      "video_id": "WaSYi0nL_ds",
+      "title": "【LIVE】能登中居鋳物館周辺　石川県穴水町",
+      "channel_id": "UCVFk3LGs7qDSlb9Sy8woSTw",
+      "channel_title": "穴水町公式チャンネル",
+      "location": {
+        "lat": 37.2305548,
+        "lng": 136.9125817,
+        "city": "穴水町",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.7,
+        "source": "gemini-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Anamizu, Ishikawa, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Anamizu, Ishikawa, Japan",
+          "lat": 37.2305548,
+          "lng": 136.9125817,
+          "display_name": "穴水町, 鳳珠郡, 石川県, 日本",
+          "source": "gemini-geocoder",
+          "evidence": [
+            "Anamizu, Ishikawa, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "能登中居鋳物館周辺 石川県穴水町",
+        "穴水町公式チャンネル",
+        "石川県鳳珠郡穴水町の公式youtubeチャンネルです。",
+        "石川県鳳珠郡穴水町の公式youtubeチャンネルです"
+      ],
+      "status": "resolved",
+      "ai": {
+        "video_id": "WaSYi0nL_ds",
+        "resolvable": true,
+        "confidence": 0.7,
+        "geocode_query": "Anamizu, Ishikawa, Japan",
+        "country": "JP"
+      }
+    },
+    {
+      "video_id": "M8iEGPEw_Ro",
+      "title": "TOKYO LIVE CAMERA ライブカメラ東京 左に東京スカイツリー 右に歌舞伎町タワー 新宿と新大久保駅周辺 東京の天気  鉄道ライブカメラ 山手線 西武新宿線",
+      "channel_id": "UCjBhov7FGF0-Wc8Ayuycv3g",
+      "channel_title": "気まぐれ 東京 ライブカメラ Live Cam",
+      "location": {
+        "lat": 35.6937632,
+        "lng": 139.7036319,
+        "city": "新宿区",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.7,
+        "source": "gemini-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Shinjuku, Tokyo, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Shinjuku, Tokyo, Japan",
+          "lat": 35.6937632,
+          "lng": 139.7036319,
+          "display_name": "新宿区, 東京都, 160-8484, 日本",
+          "source": "gemini-geocoder",
+          "evidence": [
+            "Shinjuku, Tokyo, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "Tokyo ライブカメラ東京 左に東京スカイツリー 右に歌舞伎町タワー 新宿と新大久保駅周辺 東京の天気 鉄道ライブカメラ 山手線 西武新宿線",
+        "Tokyo ライブカメラ東京 左に東京スカイツリー 右に歌舞伎町タワー 新宿と新大久保駅周辺 東京の天気",
+        "鉄道ライブカメラ 山手線 西武新宿線",
+        "気まぐれ 東京 ライブカメラ",
+        "ライブカメラ"
+      ],
+      "status": "resolved",
+      "ai": {
+        "video_id": "M8iEGPEw_Ro",
+        "resolvable": true,
+        "confidence": 0.7,
+        "geocode_query": "Shinjuku, Tokyo, Japan",
+        "country": "JP"
+      }
+    },
+    {
+      "video_id": "PV4vi9JLxk8",
+      "title": "東京駅トレインビュー・新幹線ライブカメラ（有楽町カーブ）",
+      "channel_id": "UC6Ljvl0Kghy9Fhe6SXViTPw",
+      "channel_title": "東京駅トレインビュー🚄ライブカメラ",
+      "location": {
+        "lat": 35.6818017,
+        "lng": 139.764981,
+        "city": "千代田区",
+        "region": null,
+        "country": "JP",
+        "level": "place",
+        "confidence": 0.7,
+        "source": "gemini-geocoder",
+        "renderable": true,
+        "evidence": [
+          "Tokyo Station, Tokyo, Japan"
+        ]
+      },
+      "location_candidates": [
+        {
+          "query": "Tokyo Station, Tokyo, Japan",
+          "lat": 35.6818017,
+          "lng": 139.764981,
+          "display_name": "東京駅(改札外), 丸の内一丁目, 丸の内, 千代田区, 東京都, 100-0005, 日本",
+          "source": "gemini-geocoder",
+          "evidence": [
+            "Tokyo Station, Tokyo, Japan"
+          ]
+        }
+      ],
+      "location_hints": [
+        "東京駅トレインビュー・新幹線ライブカメラ（有楽町カーブ）",
+        "東京駅トレインビュー",
+        "新幹線ライブカメラ",
+        "有楽町カーブ",
+        "東京駅トレインビュー ライブカメラ",
+        "ライブカメラ",
+        "画面の左から東海道新幹線",
+        "上野東京ライン",
+        "山手線・京浜東北線 新幹線はのぞみ、ひかり、こだまのほか、特急踊り子・湘南、サフィール踊り子、ひたち・ときわ、サンライズ瀬戸・出雲等が見られます。 Https:",
+        "京浜東北線 新幹線はのぞみ"
+      ],
+      "status": "resolved",
+      "ai": {
+        "video_id": "PV4vi9JLxk8",
+        "resolvable": true,
+        "confidence": 0.7,
+        "geocode_query": "Tokyo Station, Tokyo, Japan",
         "country": "JP"
       }
     }
@@ -337629,7 +338912,7 @@
         "미공개 영상 논란! 고경표 음주운전 사고 후 수습 행동 논란! 과거 술버릇 충격 행동 파묘! 음주운전 방지 홍보대사 논란! #고경표#고경표cctv#고경표#고경표음주운전",
         "구독이즘",
         "#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전#고경표#고경표cctv#고경표#고경표음주운전",
-        "즐거운"
+        "구독이즘에"
       ],
       "status": "unresolved",
       "ai": {
@@ -337738,7 +339021,7 @@
         "ドズル社",
         "▼現在の動画はこちら Https:",
         "現在の動画はこちら Https",
-        "Watch?v=os2ni9q70ya ▼ドズル社公式サイトはこちら！イベントなどの告知を確認できます Https:",
+        "Watch?v=cmu_cni9k2s ▼ドズル社公式サイトはこちら！イベントなどの告知を確認できます Https:",
         "ドズル社公式サイトはこちら",
         "イベントなどの告知を確認できます Https"
       ],
@@ -339018,43 +340301,6 @@
         "confidence": 0.0,
         "geocode_query": null,
         "country": null
-      }
-    },
-    {
-      "video_id": "DUht6jRXos0",
-      "title": "인카페온더비치 CCTV 방송중 2026.11월",
-      "channel_id": "UCYKiFKnOGS2g6nwv7f4B-Dw",
-      "channel_title": "제주날씨 실시간 CCTV 방송중",
-      "location": {
-        "country": "South Korea",
-        "level": "country",
-        "confidence": 0.3,
-        "source": "youtube-channel-country",
-        "renderable": false,
-        "evidence": [
-          "YouTube channel country; not camera GPS"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [
-        "인카페온더비치",
-        "방송중",
-        "인카페온더비치 방송중 2026.11월",
-        "인카페온더비치 방송중",
-        "제주날씨 실시간 방송중",
-        "제주날씨",
-        "채팅으로",
-        "제주에",
-        "다양한",
-        "이야기를"
-      ],
-      "status": "unresolved",
-      "ai": {
-        "video_id": "DUht6jRXos0",
-        "resolvable": true,
-        "confidence": 0.9,
-        "geocode_query": "In Cafe On The Beach, Jeju, South Korea",
-        "country": "KR"
       }
     },
     {
@@ -344018,15 +345264,15 @@
       "location_candidates": [],
       "location_hints": [
         "James Webb, Louisiana, United States",
-        "Drass Et, Alabama, United States",
-        "Solar System Research, Germany",
-        "Vista (eso (vía Commons), Cc By 4.0); Eso",
-        "Erik Rosolowsky (eso (vía Commons), Cc By 4.0); Eso",
-        "P. Horálek (eso (vía Commons), Cc By 4.0); Eso",
-        "G. Beccari (eso (vía Commons), Cc By 4.0); Eso",
-        "Digitized Sky Survey 2 (eso (vía Commons), Cc By 4.0); Eso",
-        "H. Drass Et Al. (eso (vía Commons), Cc By 4.0); C. Duran",
-        "Eso (eso (vía Commons), Cc By 4.0); Eso"
+        "Valentino Et, Alabama, United States",
+        "Muzzin Et, Alabama, United States",
+        "Apical (eso (vía Commons), Cc By 4.0); A. Duro",
+        "Eso (eso (vía Commons), Cc By 4.0); Eso",
+        "Msss (eso (vía Commons), Cc By 4.0); P. Horálek",
+        "F. W. Dyson, A. S. Eddington, &amp; C (eso (vía Commons), Cc By 4.0); Esa",
+        "Cesar (eso (vía Commons), Cc By 4.0); Eso",
+        "Mahdi Zamani (eso (vía Commons), Cc By 4.0); Zdeněk Bardon (&lt;a Href=\"http:",
+        "Gama And Eso (eso (vía Commons), Cc By 4.0); Eso"
       ],
       "status": "unresolved",
       "ai": {
@@ -344625,34 +345871,6 @@
       }
     },
     {
-      "video_id": "tYY9j-eAOuk",
-      "title": "ISS Live Tracker: Where Is the International Space Station Now? Real-Time Map with Calm Music, 24/7",
-      "channel_id": "UCC3Bb_RpWTNgtC9GRI3dcNQ",
-      "channel_title": "Earth Signals",
-      "location": null,
-      "location_candidates": [],
-      "location_hints": [
-        "Seen There, Indiana, United States",
-        "the, Japan",
-        "Commonwealth of, Australia",
-        "Geoscience, Australia",
-        "Land Information, New Zealand",
-        "the, New Zealand",
-        "Jpl-caltech, From Nasa's Eyes On the Solar System (eyes.nasa.gov), Adapted",
-        "Geoscience Australia",
-        "Jpl-caltech, Clouds From Noaa",
-        "Iss Tracker: Where Is the International Space Station Now? Map With Calm Music"
-      ],
-      "status": "unresolved",
-      "ai": {
-        "video_id": "tYY9j-eAOuk",
-        "resolvable": false,
-        "confidence": 0.0,
-        "geocode_query": null,
-        "country": null
-      }
-    },
-    {
       "video_id": "SDuWgcg4yHc",
       "title": "[실제상황] CCTV에 찍힌 믿기 힘든 순간들 #1 #CCTV #웃긴영상",
       "channel_id": "UC9cCKxPFWlrXUIGzjGkDMvA",
@@ -344838,43 +346056,6 @@
       }
     },
     {
-      "video_id": "5lkR7OwumQg",
-      "title": "🔴 Live Camera #2 Inside Jazzle House,  United Kingdom",
-      "channel_id": "UChgFU1eFcdrVJjjeqw2zvlQ",
-      "channel_title": "Jazzle Live Cams",
-      "location": {
-        "country": "United Kingdom",
-        "level": "country",
-        "confidence": 0.3,
-        "source": "youtube-channel-country",
-        "renderable": false,
-        "evidence": [
-          "YouTube channel country; not camera GPS"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [
-        "#2 Inside Jazzle House, United Kingdom",
-        "United Kingdom",
-        "Inside Jazzle",
-        "Jazzle",
-        "Inside My House My Playlist Https:",
-        "Inside My",
-        "My Playlist Https",
-        "Youtube.com",
-        "#jazzlelivecams © Copyright 2026 Jazzle . All Rights Reserved",
-        "Jazzlelivecams"
-      ],
-      "status": "unresolved",
-      "ai": {
-        "video_id": "5lkR7OwumQg",
-        "resolvable": false,
-        "confidence": 0.0,
-        "geocode_query": null,
-        "country": null
-      }
-    },
-    {
       "video_id": "jzZlTt5Hf4A",
       "title": "US National Parks & Monuments Live Cams 24/7 – Grand Canyon, Yosemite, Yellowstone & more",
       "channel_id": "UCocLYmkKDotp45FNiPp-umg",
@@ -344905,37 +346086,6 @@
       "status": "unresolved",
       "ai": {
         "video_id": "jzZlTt5Hf4A",
-        "resolvable": false,
-        "confidence": 0.0,
-        "geocode_query": null,
-        "country": null
-      }
-    },
-    {
-      "video_id": "hzkowsye__8",
-      "title": "Cult ritual in a parking garage security camera footage",
-      "channel_id": "UCOExemT73NTj_8_BuwlUlzA",
-      "channel_title": "TenThousandFires",
-      "location": {
-        "country": "United States",
-        "level": "country",
-        "confidence": 0.3,
-        "source": "youtube-channel-country",
-        "renderable": false,
-        "evidence": [
-          "YouTube channel country; not camera GPS"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [
-        "Cult Ritual In A Parking Garage Security",
-        "Cult Ritual",
-        "Parking Garage Security",
-        "Tenthousandfires"
-      ],
-      "status": "unresolved",
-      "ai": {
-        "video_id": "hzkowsye__8",
         "resolvable": false,
         "confidence": 0.0,
         "geocode_query": null,
@@ -344999,43 +346149,6 @@
       "status": "unresolved",
       "ai": {
         "video_id": "MVtl_S_LpNI",
-        "resolvable": false,
-        "confidence": 0.0,
-        "geocode_query": null,
-        "country": null
-      }
-    },
-    {
-      "video_id": "GqTc3s7l2ig",
-      "title": "💛1월 1일, 금요일 오전 7시까지 꼭! 들어보세요 🍀 깜짝 놀랄 돈복이 들어오고 온 집안에 재물운이 열립니다! 관세음보살 기도음악 #불교음악 #관세음보살 #복덕기도",
-      "channel_id": "UCYv7bFEDFEXEvETSlgA5p9w",
-      "channel_title": "관세음보살",
-      "location": {
-        "country": "South Korea",
-        "level": "country",
-        "confidence": 0.3,
-        "source": "youtube-channel-country",
-        "renderable": false,
-        "evidence": [
-          "YouTube channel country; not camera GPS"
-        ]
-      },
-      "location_candidates": [],
-      "location_hints": [
-        "금요일",
-        "시까지",
-        "들어보세요",
-        "돈복이",
-        "들어오고",
-        "집안에",
-        "재물운이",
-        "열립니다",
-        "관세음보살",
-        "기도음악"
-      ],
-      "status": "unresolved",
-      "ai": {
-        "video_id": "GqTc3s7l2ig",
         "resolvable": false,
         "confidence": 0.0,
         "geocode_query": null,
@@ -345152,7 +346265,265 @@
         "geocode_query": null,
         "country": null
       }
+    },
+    {
+      "video_id": "_WsHZoWzByw",
+      "title": "🔴24H直播 即時影像和美青宅工地",
+      "channel_id": "UCsLCKwieHQLK0OtEp_Z_w1A",
+      "channel_title": "DvrLive即時影像",
+      "location": {
+        "country": "Taiwan",
+        "level": "country",
+        "confidence": 0.3,
+        "source": "youtube-channel-country",
+        "renderable": false,
+        "evidence": [
+          "YouTube channel country; not camera GPS"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [
+        "24h直播 即時影像和美青宅工地",
+        "即時影像和美青宅工地",
+        "dvrlive即時影像"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "_WsHZoWzByw",
+        "resolvable": true,
+        "confidence": 0.7,
+        "geocode_query": "Hehe Town, Miaoli County, Taiwan",
+        "country": "TW"
+      }
+    },
+    {
+      "video_id": "E8e_jXQAFOs",
+      "title": "【激怒】衝撃の防犯カメラ映像…辺野古転覆事故の裏で教員は何をしていたのか？｜竹田恒泰チャンネル2",
+      "channel_id": "UCTxDz8sXbnpYAfulQMRFNEQ",
+      "channel_title": "【公式】竹田恒泰チャンネル 2",
+      "location": {
+        "country": "Japan",
+        "level": "country",
+        "confidence": 0.3,
+        "source": "youtube-channel-country",
+        "renderable": false,
+        "evidence": [
+          "YouTube channel country; not camera GPS"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [
+        "衝撃の防犯カメラ映像…辺野古転覆事故の裏で教員は何をしていたのか？｜竹田恒泰チャンネル2",
+        "衝撃の防犯カメラ映像",
+        "辺野古転覆事故の裏で教員は何をしていたのか",
+        "激怒 衝撃の防犯カメラ映像…辺野古転覆事故の裏で教員は何をしていたのか？｜竹田恒泰チャンネル2",
+        "公式 竹田恒泰チャンネル",
+        "竹田恒泰チャンネル",
+        "竹田恒泰チャンネル 2",
+        "公式 竹田恒泰チャンネル 2",
+        "検定合格教科書、遂に発売開始！",
+        "遂に発売開始"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "E8e_jXQAFOs",
+        "resolvable": false,
+        "confidence": 0.0,
+        "geocode_query": null,
+        "country": null
+      }
+    },
+    {
+      "video_id": "C28IP8aPXaI",
+      "title": "「駐車場は私の場所」と言い張る隣人が、防犯カメラの映像で頭を下げた日",
+      "channel_id": "UCaHbpFIGVlR1iY7ztz35w2Q",
+      "channel_title": "マタギ",
+      "location": null,
+      "location_candidates": [],
+      "location_hints": [
+        "「駐車場は私の場所」と言い張る隣人が、防犯カメラの映像で頭を下げた日",
+        "駐車場は私の場所",
+        "と言い張る隣人が",
+        "防犯カメラの映像で頭を下げた日",
+        "マタギ",
+        "マンションの駐車場を勝手に使われ続けた私。管理組合の集会で、防犯カメラの映像と契約書類が真実を明らかにします。最後は少し温かい結末のオリジナル物語です。 ※登場人物・内容はすべてフィクションです。",
+        "亀の食事を見てください。",
+        "亀の食事を見てください"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "C28IP8aPXaI",
+        "resolvable": false,
+        "confidence": 0.0,
+        "geocode_query": null,
+        "country": null
+      }
+    },
+    {
+      "video_id": "ndW6bNjCScU",
+      "title": "중간광고 없음 🌅 새해에는 좋은 일만 있을 것 같은 하늘이에요 ✨ | 새해에 듣기 좋은 감성 팝송 · 카페음악 | New Year in New York | 24/7 LIVE",
+      "channel_id": "UCHbyjAViI_b2AnX6FBbFMVg",
+      "channel_title": "Lateflow | Chill Pop & R&B",
+      "location": {
+        "country": "South Korea",
+        "level": "country",
+        "confidence": 0.3,
+        "source": "youtube-channel-country",
+        "renderable": false,
+        "evidence": [
+          "YouTube channel country; not camera GPS"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [
+        "중간광고",
+        "새해에는",
+        "하늘이에요",
+        "새해에",
+        "카페음악",
+        "중간광고 없음 새해에는 좋은 일만 있을 것 같은 하늘이에요",
+        "중간광고 없음 새해에는 좋은 일만 있을",
+        "것 같은 하늘이에요",
+        "새해에 듣기 좋은 감성 팝송 · 카페음악",
+        "새해에 듣기 좋은 감성 팝송"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "ndW6bNjCScU",
+        "resolvable": false,
+        "confidence": 0.0,
+        "geocode_query": null,
+        "country": null
+      }
+    },
+    {
+      "video_id": "uWk6lWUwFjo",
+      "title": "City of Auburn Toomer's Corner Webcam",
+      "channel_id": "UCcbzs8WNAZ_UOp21fJzSHfA",
+      "channel_title": "CityofAuburnAL",
+      "location": {
+        "country": "United States",
+        "level": "country",
+        "confidence": 0.3,
+        "source": "youtube-channel-country",
+        "renderable": false,
+        "evidence": [
+          "YouTube channel country; not camera GPS"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [
+        "Official Youtube Channel of the City of Auburn, Alabama Municipal Government",
+        "City of Auburn Toomer's Corner",
+        "Cityofauburnal",
+        "Youtube Channel of the City",
+        "Youtube Channel of the City of Auburn",
+        "Alabama Municipal Government"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "uWk6lWUwFjo",
+        "resolvable": true,
+        "confidence": 0.9,
+        "geocode_query": "Toomer's Corner, Auburn, United States",
+        "country": "US"
+      }
+    },
+    {
+      "video_id": "OpiK3IZT3vA",
+      "title": "[노스텔지아] 오픈런 1등 원정대 3000만원 장전완료 노우주+전드+교화",
+      "channel_id": "UCc6fr84Q_ACFHWFm0AWOS7g",
+      "channel_title": "리전드",
+      "location": {
+        "country": "South Korea",
+        "level": "country",
+        "confidence": 0.3,
+        "source": "youtube-channel-country",
+        "renderable": false,
+        "evidence": [
+          "YouTube channel country; not camera GPS"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [
+        "노스텔지아",
+        "오픈런",
+        "원정대",
+        "장전완료",
+        "노우주",
+        "오픈런 1등 원정대 3000만원 장전완료 노우주+전드+교화",
+        "장전완료 노우주",
+        "노스텔지아 오픈런 1등 원정대 3000만원 장전완료 노우주+전드+교화",
+        "리전드",
+        "투네이션"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "OpiK3IZT3vA",
+        "resolvable": false,
+        "confidence": 0.0,
+        "geocode_query": null,
+        "country": null
+      }
+    },
+    {
+      "video_id": "mP0SL3QS_CU",
+      "title": "Одинокие планеты в вечной темноте: миры без звёзд и солнц в глубоком космосе",
+      "channel_id": "UCs_eau7gxdmV5Y8_W-4Bo-w",
+      "channel_title": "Астронавигатор",
+      "location": null,
+      "location_candidates": [],
+      "location_hints": [
+        "Одинокие Планеты В Вечной Темноте: Миры Без Звёзд И Солнц В Глубоком Космосе",
+        "Одинокие Планеты В Вечной Темноте",
+        "Миры Без Звёзд И Солнц В",
+        "Глубоком Космосе",
+        "Астронавигатор",
+        "Одинокие Планеты В Вечной Темноте: Миры Без Звёзд И Солнц В Глубоком Космосе 47"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "mP0SL3QS_CU",
+        "resolvable": false,
+        "confidence": 0.0,
+        "geocode_query": null,
+        "country": null
+      }
+    },
+    {
+      "video_id": "qKs4uMNFsq0",
+      "title": "鳶峰全天域星空直播",
+      "channel_id": "UCEdZXvctNcZNikVP26UYucA",
+      "channel_title": "臺北天文館YT",
+      "location": {
+        "country": "Taiwan",
+        "level": "country",
+        "confidence": 0.3,
+        "source": "youtube-channel-country",
+        "renderable": false,
+        "evidence": [
+          "YouTube channel country; not camera GPS"
+        ]
+      },
+      "location_candidates": [],
+      "location_hints": [
+        "這裡是臺北天文館的官方頻道！2024年全新改版，提供給大家更新更好的影音服務，帶領您一起遨遊宇宙之美！",
+        "這裡是臺北天文館的官方頻道",
+        "鳶峰全天域星空直播",
+        "臺北天文館yt",
+        "#星空直播 #臺北天文館 #天文館直播 臺北天文館allsky星空直播使用架設於無光害地區的全天域攝影機，提供即時的星空影像，也可作為該地天候狀況與觀星條件的參考。 本站架設地點：合歡山暗空公園鳶峰遊客中心",
+        "提供給大家更新更好的影音服務",
+        "帶領您一起遨遊宇宙之美"
+      ],
+      "status": "unresolved",
+      "ai": {
+        "video_id": "qKs4uMNFsq0",
+        "resolvable": true,
+        "confidence": 0.7,
+        "geocode_query": "Cingfeng, Nantou, Taiwan",
+        "country": "TW"
+      }
     }
   ],
-  "ai_resolved_at": "2026-12-31T21:44:25Z"
+  "ai_resolved_at": "2027-01-01T22:06:02Z"
 }
